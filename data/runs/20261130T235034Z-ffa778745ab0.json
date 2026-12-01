@@ -1,0 +1,151 @@
+{
+  "run_id": "ffa778745ab0",
+  "status": "partial_success",
+  "started_at": "2026-11-30T23:50:34+00:00",
+  "duration_seconds": 949.0,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "collect",
+      "enrich",
+      "classify",
+      "score",
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "collection_window": [
+      "2026-11-23",
+      "2026-11-30"
+    ],
+    "articles_found": 393,
+    "articles_new": 328,
+    "articles_duplicate": 65,
+    "possible_duplicates": 1,
+    "collection_errors": 0,
+    "failed_sources": [],
+    "per_source": [
+      {
+        "source": "openalex",
+        "collected": 100,
+        "inserted": 81,
+        "updated": 4,
+        "ignored": 15,
+        "flagged_duplicates": 1,
+        "invalid": 0,
+        "requests": 8,
+        "errors": []
+      },
+      {
+        "source": "pubmed",
+        "collected": 95,
+        "inserted": 77,
+        "updated": 1,
+        "ignored": 17,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 6,
+        "errors": []
+      },
+      {
+        "source": "arxiv",
+        "collected": 99,
+        "inserted": 99,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "collected": 99,
+        "inserted": 71,
+        "updated": 1,
+        "ignored": 27,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      }
+    ],
+    "crossref_checked": 32,
+    "crossref_confirmed": 1,
+    "articles_classified": 293,
+    "articles_without_category": 210,
+    "classification_uncertain": 45,
+    "articles_scored": 328,
+    "curation_backlog": 1,
+    "curation_triaged": 100,
+    "curated": 15,
+    "curation_decisions": {
+      "publish": 3,
+      "consider": 1,
+      "reject": 10,
+      "priority": 1
+    },
+    "curation_rejected": 10,
+    "curation_approved": 5,
+    "curation_explanations": {
+      "632": "REJEITAR (47.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa analisa uma intervenção pontual de nutrição esportiva em um grupo de apenas 15 jogadoras de vôlei, resultando em dados incrementais e de apelo muito específico. Ademais, o cegamento incompleto relatado pelos autores limita a força das conclusões sobre os efeitos diretos da cafeína. Por ser um estudo altamente especializado e sem grande potencial de despertar curiosidade no público amplo, não atende aos critérios editoriais da UFABC Science.\nTriagem: curiosidade 76 (Uso inusitado de chiclete com cafeína para melhorar tempo de reação e salto em atletas de vôlei fatigadas.).\nPotencial de curiosidade: 42 — O tema possui apelo restrito ao público geral, interessando principalmente a profissionais de ciências do esporte e nutrição esportiva.\nRelevância científica: 58 — Estudo experimental cruzado e duplo-cego sobre fadiga e suplementação, porém limitado por uma amostra pequena de apenas 15 atletas.\nGrau de novidade: 45 — Investiga um nicho incremental na literatura já existente sobre o uso de cafeína para desempenho esportivo.\nPotencial de impacto: 38 — Aplicação prática altamente específica para estratégias de suplementação em modalidades esportivas pontuais, sem grande alcance social ou tecnológico.\nQualidade das evidências: 60 — Trabalho publicado em periódico revisado por pares com desenho rigoroso, mas com limitações metodológicas reconhecidas no cegamento dos participantes.",
+      "639": "REJEITAR (72.4)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta elevado rigor científico e contribui para a compreensão da resistência à imunoterapia no carcinoma hepatocelular em modelos de camundongos. No entanto, por se tratar de um resultado pré-clínico muito específico e técnico sobre cepas de bactérias intestinais, possui baixo potencial de suscitar curiosidade no público geral da UFABC Science. Portanto, recomenda-se a não publicação.\nTriagem: curiosidade 82 (Mostra que bactérias da microbiota intestinal podem acelerar o câncer de fígado e gerar resistência à imunoterapia.).\nPotencial de curiosidade: 62 — Embora a influência da microbiota no câncer seja um tema de interesse, a abordagem é bastante técnica e focada em espécies bacterianas específicas, com apelo limitado para leitores leigos.\nRelevância científica: 82 — O estudo combina amostragem clínica de pacientes com experimentos causais detalhados de transplante de microbiota e colonização em modelos animais.\nGrau de novidade: 70 — Traz o avanço de identificar espécies específicas de Bacteroidetes envolvidas na resistência à imunoterapia no câncer de fígado, adicionando detalhamento a um campo já em expansão.\nPotencial de impacto: 72 — Pode futuramente subsidiar novos biomarcadores de resposta ou abordagens para modulação da microbiota no tratamento do carcinoma hepatocelular.\nQualidade das evidências: 85 — Trabalho publicado em periódico revisado por pares com rigorosa validação experimental mecanicista, embora as limitações incluam a amostragem humana reduzida e dependência de modelos animais.",
+      "793": "REJEITAR (67.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta uma aplicação técnica bem executada para sondar a coroa solar utilizando a cintilação do sinal de rádio da sonda Tianwen-1. Contudo, trata-se de um trabalho altamente especializado e focado em um evento específico de conjunção, sem apelo direto ou aparente para o leitor leigo da UFABC Science. Por ser excessivamente específico e técnico, o artigo não atinge os critérios de publicação da revista.\nTriagem: curiosidade 76 (Usa de forma engenhosa o sinal de rádio de uma sonda em Marte para investigar a coroa solar.).\nPotencial de curiosidade: 58 — Usar os sinais de rádio de uma sonda em Marte para analisar o Sol é um conceito curioso, mas os detalhes técnicos sobre cintilação de frequência Doppler atraem pouco o público geral.\nRelevância científica: 75 — O estudo valida experimentalmente um parâmetro de cintilação de frequência correlacionando dados da Tianwen-1 com observações dos satélites SOHO e SDO.\nGrau de novidade: 68 — Aplica técnicas conhecidas de rádio-ocultação e cintilação aos dados específicos da conjunção superior da sonda chinesa Tianwen-1 em 2021.\nPotencial de impacto: 62 — Oferece um método útil para a comunidade de física solar e comunicações de espaço profundo, mas com aplicação restrita a períodos específicos de conjunção.\nQualidade das evidências: 85 — Trabalho publicado em periódico revisado por pares (Research in Astronomy and Astrophysics) com dados observacionais validados por múltiplos observatórios solares.",
+      "873": "REJEITAR (69.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta uma contribuição metodologicamente sólida na interseção entre inteligência artificial e física solar-terrestre. No entanto, o foco principal é fortemente técnico e voltado para a estabilização de parâmetros em modelos computacionais de atribuição de temperatura. Por ser excessivamente específico e ter um apelo de curiosidade limitado para leitores não especialistas, o artigo não atinge o perfil editorial exigido pela UFABC Science.\nTriagem: curiosidade 75 (Uso inovador de redes neurais para isolar a influência da atividade solar na temperatura da Terra.).\nPotencial de curiosidade: 58 — Embora a influência do Sol no clima seja um tema de interesse geral, a abordagem do artigo foca predominantemente no desempenho técnico e na estabilização de parâmetros do modelo PINN.\nRelevância científica: 78 — Demonstra avanço metodológico significativo ao combinar equações de balanço de energia com redes neurais, superando regressões lineares convencionais na separação de sinais climáticos.\nGrau de novidade: 72 — Inova ao aplicar PINNs com restrições físicas para estimar a sensibilidade solar a partir de dados observacionais de longo prazo sem especificação prévia do período.\nPotencial de impacto: 65 — Oferece contribuição técnica para estudos de atribuição climática e aponta limitações relevantes no uso de estações meteorológicas urbanas, mas possui impacto prático direto moderado.\nQualidade das evidências: 82 — Pesquisa publicada em periódico com revisão por pares, apresentando testes de ablação detalhados e validação robusta em diferentes escalas espaciais.",
+      "957": "REJEITAR (50.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa propõe uma estrutura metodológica importante para a prática docente no contexto do uso da IA generativa. No entanto, por se tratar de um modelo pedagógico teórico focado no ambiente acadêmico, carece do apelo e do elemento de descoberta surpreendente necessários para a UFABC Science. Por ser um conteúdo específico para educadores e sem resultados empíricos marcantes, não é recomendada a publicação.\nTriagem: curiosidade 80 (Discute como a IA generativa pode inibir a criatividade dos estudantes e como mitigar o problema.).\nPotencial de curiosidade: 45 — Trata-se de uma proposta de modelo pedagógico para uso em sala de aula, de interesse restrito a educadores e sem o fator de surpresa ou fascínio necessário para o leitor leigo.\nRelevância científica: 55 — Articula abordagens teóricas consolidadas sobre aprendizagem e criatividade, mas restringe-se a uma proposição conceitual sem a inclusão de dados ou validações empíricas no resumo.\nGrau de novidade: 50 — Combina estruturas teóricas já existentes (Boden e Kolb) aplicadas ao contexto recente de IA, constituindo uma contribuição pedagógica incremental.\nPotencial de impacto: 50 — Pode auxiliar docentes a estruturarem atividades de reflexão sobre IA, mas seu alcance fica limitado ao ambiente de ensino.\nQualidade das evidências: 60 — Artigo revisado por pares publicado na ASCILITE, contudo apresenta caráter majoritariamente expositivo e conceitual, sem evidências estatísticas ou experimentais.",
+      "1037": "PUBLICAR (81.5)\nNota 82: publicar.\nIA: O estudo apresenta uma avanço consistente na imunoterapia contra o câncer e infecções virais ao identificar o marcador CD49f em células T de memória stem-like. A pesquisa combina validação clínica em pacientes transplantados e testes in vivo em modelos de linfoma. Por possuir alto rigor científico no PNAS e potencial translacional direto, merece publicação na UFABC Science.\nTriagem: curiosidade 82 (Identifica marcador celular que revela células T com potencial de autorrenovação para imunoterapias contra o câncer.).\nPotencial de curiosidade: 72 — A descoberta de um marcador específico para melhorar imunoterapias é interessante, mas exige tradução de conceitos complexos de imunologia para o leitor comum.\nRelevância científica: 88 — Estudo publicado no PNAS com evidências sólidas integrando análises transcricionais, dados clínicos de pacientes transplantados e testes em modelos pré-clínicos.\nGrau de novidade: 82 — Estabelece a CD49f como novo marcador para selecionar subpopulações de células T com capacidade de autorrenovação e maior eficácia terapêutica.\nPotencial de impacto: 85 — Oferece uma estratégia prática para aprimorar a consistência, durabilidade e resposta clínica de imunoterapias como CAR-T e terapias celulares vírus-específicas.\nQualidade das evidências: 88 — Trabalho revisado por pares que combina ensaios funcionais humanos in vitro, dados de acompanhamento clínico e validação in vivo em animais.",
+      "1048": "REJEITAR (62.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do rigor técnico e do valor clínico das evidências histológicas e funcionais apresentadas, a pesquisa aborda uma aplicação muito específica da medicina de reabilitação. O trabalho não possui o apelo de curiosidade abrangente exigido pela linha editorial da UFABC Science. Por ser um avanço incremental e técnico, recomenda-se a não publicação.\nTriagem: curiosidade 78 (Avalia o uso de laser de CO2 fracionado para recuperar a mobilidade de articulações afetadas por queimaduras graves.).\nPotencial de curiosidade: 55 — A pesquisa descreve uma aplicação clínica incremental na reabilitação de queimaduras, apresentando baixo apelo de surpresa para o público geral.\nRelevância científica: 70 — Estudo de coorte bem documentado com 72 pacientes que combina medições clínicas de mobilidade a análises histológicas do tecido.\nGrau de novidade: 60 — O uso de laser em cicatrizes é uma prática conhecida; a contribuição inédita foca na quantificação da amplitude articular e marcadores histológicos específicos.\nPotencial de impacto: 65 — Oferece suporte empírico para otimizar protocolos de reabilitação física em queimados, restrito a uma subespecialidade médica.\nQualidade das evidências: 70 — Trabalho publicado em periódico revisado por pares com avaliação cega, mas limitado por ser um estudo retrospectivo de centro único.",
+      "1266": "REJEITAR (71.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora o estudo seja metodologicamente robusto e publicado em um periódico de renome, seus resultados são predominantemente limites estatísticos e restrições para modelos teóricos. A única galáxia candidata a abrigar um sistema binário (NGC 3783) ainda requer confirmação para descartar a hipótese de ser apenas emissão de poeira. Por ser uma contribuição técnica e específica para especialistas em astrofísica extragaláctica, não atinge o patamar de apelo geral e surpresa exigido pela UFABC Science.\nTriagem: curiosidade 78 (Busca astronômica por sistemas binários de buracos negros supermassivos em galáxias próximas.).\nPotencial de curiosidade: 65 — A ideia de encontrar buracos negros supermassivos em órbita dupla desperta curiosidade, mas o resultado foca em restrições estatísticas e em um único candidato incerto.\nRelevância científica: 80 — Trabalho publicado em periódico de alto impacto, empregando observações avançadas do VLTI/GRAVITY e comparação com simulações cosmológicas.\nGrau de novidade: 70 — Demonstra pioneiramente a aplicação de interferometria no infravermelho para busca sistemática de sistemas binários em escala de parsec.\nPotencial de impacto: 60 — Contribui para calibrar modelos de evolução galáctica, mas não confirma definitivamente a existência do sistema binário.\nQualidade das evidências: 85 — Pesquisa revisada por pares com diagnósticos de calibração rigorosos, explicitando que a assimetria observada pode ser apenas poeira circunuclear.",
+      "1322": "REJEITAR (74.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa possui alto rigor acadêmico e relevância clínica indiscutível ao mapear biomarcadores do declínio cognitivo. No entanto, por focar em modelos estatísticos de interação entre amiloide e hiperintensidades da substância branca, o resultado é específico e técnico demais para o público geral da UFABC Science. Como não desperta a curiosidade ampla exigida pela linha editorial, a publicação como matéria não é recomendada.\nTriagem: curiosidade 75 (Investiga como o Alzheimer e lesões vasculares cerebrais atuam juntos no declínio cognitivo.).\nPotencial de curiosidade: 62 — Apesar do tema afetar a saúde do cérebro, a descoberta concentra-se em interações estatísticas de biomarcadores, sendo excessivamente técnica para o leitor leigo.\nRelevância científica: 85 — Estudo robusto baseado em duas coortes longitudinais independentes (totalizando 1.693 participantes) e publicado no periódico revisado por pares Neurology.\nGrau de novidade: 75 — Aporta clareza sobre como a doença de Alzheimer e a doença microvascular cerebral interagem ou agem de forma distinta ao longo da progressão clínica.\nPotencial de impacto: 78 — Oferece subsídios importantes para a avaliação e interpretação da resposta a terapias modificadoras de Alzheimer conforme a carga vascular do paciente.\nQualidade das evidências: 82 — Trabalho revisado por pares com metodologia longitudinal sólida, cujas limitações observacionais e estatísticas foram explicitamente declaradas.",
+      "1461": "REJEITAR (66.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora a pesquisa demonstre um uso engenhoso dos dados do GECAM para detectar raios cósmicos, o foco do trabalho é altamente instrumental e técnico. A descoberta não possui o apelo de curiosidade geral ou o potencial de transformação necessários para os padrões editoriais da UFABC Science. Trata-se de um avanço incremental e muito específico para a área de instrumentação espacial.\nTriagem: curiosidade 81 (Revela como um monitor espacial feito para raios gama pode ser reutilizado para rastrear raios cósmicos de alta energia.).\nPotencial de curiosidade: 55 — A ideia de reaproveitar um detector espacial para outra função é interessante, mas a técnica é bastante específica e não desperta imediata fascinação no público leigo.\nRelevância científica: 75 — Estudo publicado em periódico revisado por pares, combinando simulações rigorosas em Geant4 com dados reais de observação durante tempestades geomagnéticas.\nGrau de novidade: 70 — Propõe uma aplicação inédita para os dados do instrumento GECAM, expandindo a capacidade de monitoramento de raios cósmicos sem necessidade de novos hardware.\nPotencial de impacto: 60 — Complementa os instrumentos dedicados ao estudo de raios cósmicos em órbita baixa, porém com impacto restrito à comunidade de instrumentação astrofísica.\nQualidade das evidências: 80 — Trabalho publicado em periódico especializado com revisão por pares e validação empírica cruzada com simulações computacionais.",
+      "1510": "AVALIAR SE HOUVER ESPAÇO (72.0)\nNota 72: avaliar se houver espaço.\nIA: A pesquisa apresenta uma abordagem promissora para explicar a natureza dos 'pequenos pontos vermelhos' descobertos pelo JWST, utilizando dados reais de observações astronômicas. No entanto, por se tratar de um preprint que ainda não foi revisado por pares, a publicação na UFABC Science deve aguardar a validação acadêmica formal do trabalho ou ser apresentada com as devidas ressalvas sobre o estágio da publicação.\nTriagem: curiosidade 85 (Explora a hipótese exótica de 'estrelas de buraco negro' para explicar objetos misteriosos detectados pelo JWST.).\nPotencial de curiosidade: 78 — A ideia de 'estrelas de buraco negro' e o mistério dos pontos vermelhos revelados pelo Telescópio James Webb atraem forte interesse do público leigo curioso sobre os primórdios do universo.\nRelevância científica: 75 — O estudo aplica modelagem de fotoionização e ajuste de distribuição espectral de energia em 22 objetos do banco de dados ASTRODEEP-JWST, contribuindo para o debate astronômico atual.\nGrau de novidade: 70 — Aplica o cenário teórico de BH* para reproduzir o formato em V da energia espectral e estimar massas de buracos negros e galáxias hospedeiras de forma autoconsistente.\nPotencial de impacto: 72 — Oferece uma explicação que reduz a tensão teórica sobre a densidade numérica de buracos negros supermassivos no universo primitivo, impactando os modelos de coevolução galáxia-buraco negro.\nQualidade das evidências: 50 — Trata-se de um preprint publicado no arXiv que ainda não passou pelo processo de revisão por pares.",
+      "1547": "PUBLICAR (83.2)\nNota 83: publicar.\nIA: A pesquisa merece ser publicada por apresentar uma descoberta surpreendente e altamente relevante sobre os efeitos colaterais da IA no trabalho cognitivo. Ao demonstrar que a IA generativa amplia a desigualdade de desempenho em debates orais — favorecendo desproporcionalmente indivíduos de alta habilidade —, o estudo desafia a noção comum de que essas ferramentas são puramente equalizadoras. Trata-se de um experimento controlado aleatorizado de elevada qualidade metodológica, publicado em um periódico de alto impacto.\nTriagem: curiosidade 85 (Experimento surpreendente mostrando que o uso de IA generativa pode aumentar a desigualdade em competições humanas.).\nPotencial de curiosidade: 82 — O achado é contraintuitivo: enquanto muitos supõem que a IA serve como um equalizador para iniciantes, o estudo revela que ela amplia a vantagem dos mais capazes em tarefas orais de julgamento complexo.\nRelevância científica: 85 — Estudo experimental rigoroso publicado na Management Science, com metodologia de ensaio controlado aleatorizado para decompor os efeitos heterogêneos da IA por tipo de subtarefa.\nGrau de novidade: 83 — Inova ao mover o foco dos estudos de IA generativa de tarefas escritas para a comunicação oral intensiva em conhecimento, analisando o impacto diferenciado entre tarefas de julgamento e de substituição.\nPotencial de impacto: 80 — Oferece percepções cruciais para organizações e formuladores de políticas sobre como a adoção de IA pode reconfigurar a produtividade e a desigualdade no mercado de trabalho qualificado.\nQualidade das evidências: 88 — Pesquisa baseada em experimento controlado aleatorizado (RCT), com dados abertos e aprovada por revisão por pares no periódico Management Science.",
+      "1606": "PUBLICAR (77.3)\nNota 77: publicar.\nIA: A pesquisa merece publicação por apresentar uma explicação elegante e computacionalmente fundamentada para como o cérebro transforma episódios do dia a dia em conhecimento generalizado durante o sono. O tema desperta grande curiosidade no público geral ao abordar a dinâmica dos sonhos e da memória sob uma perspectiva científica rigorosa. Por se tratar de um modelo teórico e in silico, o texto deve deixar claro que os achados geram hipóteses a serem confirmadas por experimentos em modelos vivos.\nTriagem: curiosidade 84 (Apresenta um modelo neurocomputacional fascinante sobre como o sono transforma memórias episódicas em conhecimento geral.).\nPotencial de curiosidade: 82 — O estudo aborda uma pergunta intuitiva e fascinante sobre como o cérebro abstrai aprendizados e gera associações parecidas com sonhos durante as diferentes fases do sono.\nRelevância científica: 78 — Trabalho revisado por pares que propõe uma explicação parcimoniosa e biologicamente plausível para a consolidação de memória semântica a partir de dados sequenciais do hipocampo.\nGrau de novidade: 76 — Integra redes corticais e hipocampais utilizando exclusivamente regras de plasticidade hebbiana e anti-hebbiana para simular os papéis distintos de NREM e REM.\nPotencial de impacto: 70 — Oferece previsões testáveis sobre conectividade cortical que podem guiar novos experimentos em neurociência, embora esteja limitado a uma simulação computacional.\nQualidade das evidências: 75 — Publicado em periódico revisado por pares com metodologia computacional bem definida, embora dependa de validação experimental biológica posterior.",
+      "1679": "REJEITAR (68.3)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora a pesquisa utilize dados robustos do Telescópio Espacial James Webb para caracterizar um objeto no universo jovem, o foco em detalhes técnicos de espectroscopia de linhas Balmer e hélio torna o conteúdo árido e específico demais para o leitor geral da UFABC Science. Adicionalmente, o trabalho é um preprint que ainda não passou por revisão por pares. Por esses motivos, o artigo não atinge o limiar de interesse amplo necessário para publicação.\nTriagem: curiosidade 85 (Descoberta surpreendente via telescópio JWST de um buraco negro supermassivo envolto em gás denso no universo jovem.).\nPotencial de curiosidade: 65 — A descoberta de um buraco negro envolto em gás no universo jovem tem apelo para fãs de astronomia, mas o foco em análises de largura de linhas espectrais torna o texto excessivamente técnico.\nRelevância científica: 78 — O estudo traz dados observacionais ultraprofundos do JWST que ajudam a esclarecer a natureza física dos chamados 'pontos vermelhos' e corrige estimativas anteriores de variabilidade.\nGrau de novidade: 70 — Traz restrições inéditas sobre a densidade do gás, metalicidade e massa do buraco negro utilizando novas observações do programa DAJE combinadas a dados de arquivo.\nPotencial de impacto: 62 — Contribui para a compreensão da evolução de buracos negros primordiais e galáxias no desvio para o vermelho z=7,04, com impacto restrito à astrofísica extragaláctica.\nQualidade das evidências: 60 — Utiliza dados espectroscópicos de alta resolução do JWST, mas é um preprint disponibilizado no arXiv que ainda não passou por revisão por pares.",
+      "1782": "PRIORIDADE MÁXIMA (85.8)\nNota 86: prioridade máxima.\nIA: A pesquisa deve ser publicada por apresentar uma descoberta inédita e de grande apelo visual e conceitual: a detecção, via JWST, da estrela que originou uma supernova rara a cerca de 19 Mpc da Terra. O trabalho foi publicado em periódico revisado por pares e traz avanços concretos para a compreensão de sistemas estelares binários antes de sua explosão. A matéria tem enorme potencial para despertar a curiosidade do público geral sem perder o rigor científico.\nTriagem: curiosidade 82 (Detecção astronômica direta pelo JWST da estrela progenitora de uma supernova antes da explosão.).\nPotencial de curiosidade: 88 — A ideia de usar imagens do JWST para 'encontrar a estrela antes de ela explodir' é um conceito fascinante e instigante para leitores curiosos.\nRelevância científica: 85 — Apresenta a primeira identificação de um candidato a sistema progenitor para a subclasse Ia-CSM, fornecendo evidências observacionais cruciais sobre a evolução dessas supernovas.\nGrau de novidade: 90 — Trata-se da primeira detecção de uma fonte candidata pré-explosão para uma supernova termonuclear feita pelo JWST e para essa subclasse específica.\nPotencial de impacto: 78 — Ajuda a resolver debates teóricos de longa data sobre a natureza dos sistemas binários que originam supernovas do tipo Ia-CSM.\nQualidade das evidências: 85 — Estudo publicado em periódico revisado por pares (Astronomy & Astrophysics), utilizando rigorosa análise astrométrica e modelagem de SED, mantendo a cautela ao tratar o objeto como candidato."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 6,
+    "contents_generated": 2,
+    "verification_passed": 1,
+    "verification_warning": 1,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 1703,
+      "informacao_insuficiente": 59,
+      "ja_aprovado": 15,
+      "rejeitado_pela_curadoria": 27,
+      "sem_alteracoes": 10,
+      "bloqueado_por_verificacao": 2
+    },
+    "markdown_files": [
+      "persist/data/editorial/pending/article-1782.md",
+      "persist/data/editorial/pending/article-1547.md"
+    ]
+  },
+  "errors": [
+    "artigo 1037: Provedor indisponível: HTTP 429",
+    "artigo 1606: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1244: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1510: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "ufabc-science/edition-publication@1",
+  "edition_number": 4,
+  "slug": "edicao-004",
+  "title": "UFABC Science — Edição 004",
+  "week": "2026-W49",
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-06",
+  "published_at": "2026-12-01T00:06:24.801196+00:00",
+  "published_by": "Publicação automática",
+  "introduction": "Nesta edição, reunimos 6 pesquisas recentes em Astronomia e Universo e Intersecções Científicas.\n\nOs resumos foram escritos por inteligência artificial a partir dos dados públicos de cada estudo e só entraram na edição depois de passar por todas as checagens automáticas de fidelidade (números, autores, DOI, link e identificação de preprints). **Não houve revisão humana.** Consulte sempre a pesquisa original pelo link em cada texto.",
+  "introduction_reviewer": "Publicação automática",
+  "items": [
+    {
+      "position": 1,
+      "article_id": 1782,
+      "editorial_section": "astronomia-e-universo",
+      "review_id": 53,
+      "content_hash": "d08baa2dd19d79cf02e65dcbe7715d5239d7d009f6676559c29161a61d717787",
+      "reviewer": "Publicação automática",
+      "doi": "10.1051/0004-6361/202662558",
+      "title": "JWST detects a dusty AGB-like source before the Type Ia-CSM supernova 2026sqf"
+    },
+    {
+      "position": 2,
+      "article_id": 1039,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 50,
+      "content_hash": "6a8dbdf833d1600927135a55a780c005665024174e431919c7edfa6bf749b888",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2536885123",
+      "title": "Music illuminates sociocultural dimensions of autobiographical memory."
+    },
+    {
+      "position": 3,
+      "article_id": 1329,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 51,
+      "content_hash": "41f605c9319e55c8d960b40a844f4faee014d768a1f4bb8bf48bc891975eb61b",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2617434123",
+      "title": "Phase coding supports neuronal replication and enables combinatorial problem solving."
+    },
+    {
+      "position": 4,
+      "article_id": 1035,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 48,
+      "content_hash": "0e25a111b0353c49238923e1fe54d88c340f5c54c81e5d762d54203b4116b5e9",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2612825123",
+      "title": "Language model teams as distributed systems."
+    },
+    {
+      "position": 5,
+      "article_id": 112,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 43,
+      "content_hash": "b3b9438d4c32a33aa2c34ad8ff888831a8a25b8159041434852ee31009c98efa",
+      "reviewer": "Publicação automática",
+      "doi": "10.1212/wnl.0000000000218680",
+      "title": "Semantic Processing in Unresponsive Patients With Acute Brain Injury."
+    },
+    {
+      "position": 6,
+      "article_id": 423,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 44,
+      "content_hash": "c5584bf95f9e93e6d83dfae82fc99ab5616b123dd65bc422dc2e68ac4ac94e2c",
+      "reviewer": "Publicação automática",
+      "doi": "10.1002/rob.70379",
+      "title": "Cheetah‐Inspired Tensegrity Quadruped Robot for High‐Speed Galloping and Terrain Adaptation"
+    }
+  ]
+}

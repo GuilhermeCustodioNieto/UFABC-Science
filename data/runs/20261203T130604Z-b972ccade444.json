@@ -1,0 +1,81 @@
+{
+  "run_id": "b972ccade444",
+  "status": "partial_success",
+  "started_at": "2026-12-03T13:06:04+00:00",
+  "duration_seconds": 788.96,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [],
+    "curation_backlog": 7,
+    "curation_triaged": 100,
+    "curated": 2,
+    "curation_decisions": {
+      "reject": 2
+    },
+    "curation_rejected": 2,
+    "curation_approved": 0,
+    "curation_explanations": {
+      "1621": "REJEITAR (68.9)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do rigor metodológico da meta-análise e da relevância clínica em avaliar ferramentas digitais para transtornos psiquiátricos, o estudo confirma dados incrementais já esperados sobre o impacto modesto do mindfulness digital. A alta heterogeneidade e a ausência de uma descoberta verdadeiramente surpreendente ou transformadora fazem com que o trabalho não atinja o nível de curiosidade e apelo editorial exigido pela UFABC Science.\nPotencial de curiosidade: 58 — O tema de aplicativos de mindfulness para saúde mental é bastante popular e conhecido do público geral; os resultados confirmam um efeito modesto esperado, sem trazer reviravoltas ou conceitos surpreendentes.\nRelevância científica: 82 — Trata-se da primeira meta-análise de intervenções digitais de mindfulness restrita a populações clínicas aplicando a metodologia GRADE e ferramentas Cochrane em 10 domínios psiquiátricos.\nGrau de novidade: 60 — Consolida dados de estudos publicados entre 2008 e 2025, fornecendo uma síntese quantitativa importante, mas sem apresentar um método ou conceito inédito.\nPotencial de impacto: 68 — Reforça o potencial de aplicativos e programas online como opções de baixo custo e acessíveis para integração em sistemas de saúde mental, embora os efeitos sejam de pequena magnitude.\nQualidade das evidências: 88 — Estudo publicado em periódico revisado por pares, com avaliação rigorosa de risco de viés (ferramentas Cochrane) e certeza da evidência pelo sistema GRADE.",
+      "1627": "REJEITAR (69.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do rigor científico e do ineditismo na identificação de novos alvos moleculares no cérebro com Alzheimer, a pesquisa é excessivamente específica e técnica para os leitores da UFABC Science. A análise de modificações pós-traducionais sem demonstração de causalidade ou aplicação terapêutica direta limita o apelo para um público não especializado. Portanto, o artigo não atinge a barra de curiosidade e impacto geral necessária para publicação.\nPotencial de curiosidade: 55 — A análise detalhada de modificações bioquímicas em resíduos específicos de aminoácidos é extremamente técnica e pouco acessível ao público geral.\nRelevância científica: 82 — Pesquisa sólida realizada com espectrometria de massa em tecidos cerebrais pós-morte de 101 participantes, apresentando correlações estatísticas significativas.\nGrau de novidade: 78 — Descobre mais de 20 novas associações de PTMs com o acúmulo de tau e amiloide-β, expandindo o catálogo molecular da patologia do Alzheimer.\nPotencial de impacto: 65 — Fornece um atlas de alvos potenciais para futuros estudos mecanicistas, mas não apresenta desdobramentos clínicos ou terapêuticos diretos no momento.\nQualidade das evidências: 75 — Estudo publicado em periódico revisado por pares (PLoS ONE), porém limitado a análises correlacionais e observacionais em amostras pós-morte."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 7,
+    "contents_generated": 0,
+    "verification_passed": 0,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 1688,
+      "informacao_insuficiente": 59,
+      "ja_aprovado": 16,
+      "rejeitado_pela_curadoria": 39,
+      "sem_alteracoes": 11,
+      "bloqueado_por_verificacao": 2
+    },
+    "markdown_files": []
+  },
+  "errors": [
+    "triagem do lote 1: Provedor indisponível: HTTP 503",
+    "triagem do lote 2: Provedor indisponível: HTTP 503",
+    "triagem do lote 3: Provedor indisponível: HTTP 503",
+    "triagem do lote 4: Provedor indisponível: HTTP 503",
+    "artigo 1308: Provedor indisponível: HTTP 503",
+    "artigo 1231: Provedor indisponível: HTTP 429",
+    "artigo 876: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 993: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 976: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 991: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1488: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1584: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1028: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 314: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1600: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 926: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1335: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1037: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 138: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1780: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1606: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1417: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1244: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1510: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

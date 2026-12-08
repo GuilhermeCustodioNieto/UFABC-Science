@@ -1,0 +1,25 @@
+{
+  "schema": "ufabc-science/edition-publication@1",
+  "edition_number": 5,
+  "slug": "edicao-005",
+  "title": "UFABC Science — Edição 005",
+  "week": "2026-W50",
+  "start_date": "2026-12-07",
+  "end_date": "2026-12-13",
+  "published_at": "2026-12-08T00:31:31.117969+00:00",
+  "published_by": "Publicação automática",
+  "introduction": "Nesta edição, reunimos 1 pesquisa recente em Intersecções Científicas.\n\nOs resumos foram escritos por inteligência artificial a partir dos dados públicos de cada estudo e só entraram na edição depois de passar por todas as checagens automáticas de fidelidade (números, autores, DOI, link e identificação de preprints). **Não houve revisão humana.** Consulte sempre a pesquisa original pelo link em cada texto.",
+  "introduction_reviewer": "Publicação automática",
+  "items": [
+    {
+      "position": 1,
+      "article_id": 1968,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 56,
+      "content_hash": "b9c79361ff5e879777941175f2cb2279631c2e008c83e7b0cd9cff5bdfae4978",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2612981123",
+      "title": "Sleep timing is associated with lunar gravity."
+    }
+  ]
+}

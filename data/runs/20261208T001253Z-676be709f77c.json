@@ -1,0 +1,158 @@
+{
+  "run_id": "676be709f77c",
+  "status": "partial_success",
+  "started_at": "2026-12-08T00:12:53+00:00",
+  "duration_seconds": 1116.09,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "collect",
+      "enrich",
+      "classify",
+      "score",
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "collection_window": [
+      "2026-11-30",
+      "2026-12-08"
+    ],
+    "articles_found": 395,
+    "articles_new": 373,
+    "articles_duplicate": 22,
+    "possible_duplicates": 3,
+    "collection_errors": 0,
+    "failed_sources": [],
+    "per_source": [
+      {
+        "source": "openalex",
+        "collected": 100,
+        "inserted": 99,
+        "updated": 0,
+        "ignored": 1,
+        "flagged_duplicates": 3,
+        "invalid": 0,
+        "requests": 8,
+        "errors": []
+      },
+      {
+        "source": "pubmed",
+        "collected": 96,
+        "inserted": 88,
+        "updated": 3,
+        "ignored": 5,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 6,
+        "errors": []
+      },
+      {
+        "source": "arxiv",
+        "collected": 100,
+        "inserted": 100,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "collected": 99,
+        "inserted": 86,
+        "updated": 0,
+        "ignored": 13,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      }
+    ],
+    "crossref_checked": 45,
+    "crossref_confirmed": 4,
+    "articles_classified": 344,
+    "articles_without_category": 239,
+    "classification_uncertain": 54,
+    "articles_scored": 373,
+    "curation_backlog": 8,
+    "curation_triaged": 100,
+    "curated": 15,
+    "curation_decisions": {
+      "priority": 1,
+      "publish": 6,
+      "reject": 8
+    },
+    "curation_rejected": 8,
+    "curation_approved": 7,
+    "curation_explanations": {
+      "796": "PUBLICAR (80.0)\nNota 80: publicar.\nIA: A pesquisa merece publicação por apresentar a descoberta de novas nuvens ultracompactas de gás sem estrelas associadas à galáxia de Andrômeda. Esses objetos são candidatos diretos a 'galáxias escuras', o que permite conectar conceitos complexos de matéria escura com observações astronômicas reais de forma acessível e instigante. O estudo é metodologicamente sólido, revisado por pares e possui alto apelo de curiosidade para a comunidade universitária.\nTriagem: curiosidade 68 (Mapeamento astronômico de nuvens de gás de alta velocidade associadas a estruturas de matéria escura ao redor da galáxia.).\nPotencial de curiosidade: 82 — A busca por 'galáxias escuras' e estruturas invisíveis compostas por matéria escura ao redor da galáxia de Andrômeda desperta forte fascínio no público leigo.\nRelevância científica: 80 — O trabalho fornece dados observacionais detalhados sobre a subestrutura de matéria escura prevista teoricamente e mapeia massas dinâmicas e de hidrogênio neutro.\nGrau de novidade: 78 — Apresenta um novo catálogo a partir do survey FAST DR2, com a maioria das nuvens ultracompactas sendo descobertas inéditas.\nPotencial de impacto: 75 — Contribui para resolver o problema da subestrutura de matéria escura e galáxias satélites no Grupo Local, embora seja um avanço predominantemente catalográfico.\nQualidade das evidências: 85 — Estudo observacional direto publicado em periódico científico com revisão por pares verificada.",
+      "1019": "REJEITAR (63.1)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta excelente rigor metodológico e relevância técnica para a padronização laboratorial do diagnóstico da doença de Alzheimer. No entanto, trata-se de um estudo de calibração e validação de limiares operacionais altamente específico. Por ser focado em detalhes de implementação de exames, não possui o grau de novidade ou apelo de curiosidade necessário para figurar na UFABC Science.\nTriagem: curiosidade 68 (Avalia a padronização de um teste de sangue simples para diagnóstico biológico do Alzheimer.).\nPotencial de curiosidade: 45 — A validação de ponto de corte e reprodutibilidade técnica de exames laboratoriais é um tema muito específico e com baixo apelo de curiosidade para leitores não especialistas.\nRelevância científica: 82 — Estudo multicêntrico publicado na revista Neurology com validação em coortes externas e metodologia sólida para diagnósticos clínicos.\nGrau de novidade: 52 — O biomarcador p-tau217 já é conhecido na literatura; o trabalho foca no ajuste fino e na validação da padronização técnica de limiares diagnósticos.\nPotencial de impacto: 70 — Pode facilitar a adoção de testes de sangue como primeira etapa no diagnóstico de Alzheimer na prática clínica diária.\nQualidade das evidências: 82 — Artigo publicado em periódico revisado por pares com boa amostra, embora apresente limitações como desenho transversal e recrutamento geograficamente restrito.",
+      "1274": "REJEITAR (60.4)\nRejeitado: não apresenta novidade relevante.\nIA: A pesquisa é uma síntese bibliográfica (revisão) que consolida conhecimentos sobre nanotecnologia e doenças do envelhecimento, sem demonstrar uma descoberta empírica ou inédita própria. De acordo com o rigor da publicação, artigos puramente de revisão sem uma nova demonstração experimental não cumprem os critérios prioritários de novidade e curiosidade para virar matéria. Por isso, a pauta não é recomendada para publicação.\nTriagem: curiosidade 70 (Revisão sobre como nanomateriais podem atuar diretamente em alvos celulares do envelhecimento.).\nPotencial de curiosidade: 58 — A aplicação de nanotecnologia contra doenças do envelhecimento é um tema interessante, mas por se tratar de uma revisão sem um experimento ou achado inédito, perde potencial de atração.\nRelevância científica: 70 — Trata-se de uma compilação estruturada e revisada por pares que sistematiza o estado da arte e aponta barreiras na tradução clínica.\nGrau de novidade: 45 — Sendo um artigo de revisão, o trabalho não apresenta um resultado empírico novo, focando-se em sintetizar achados anteriores de outros autores.\nPotencial de impacto: 60 — Ajuda a orientar futuros projetos na área ao integrar diferentes mecanismos, porém não demonstra um avanço prático ou tecnológico direto.\nQualidade das evidências: 75 — Estudo publicado em periódico revisado por pares, com análise crítica clara das limitações e barreiras para aplicação em humanos.",
+      "1837": "REJEITAR (74.6)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do indiscutível rigor metodológico e da publicação em periódico de prestígio, a pesquisa aborda aspectos altamente específicos da física estelar e magnetohidrodinâmica de anãs M. O impacto sobre a percepção de habitabilidade exoplanetária é técnico e incremental, tornando o tema árido para a comunidade universitária não especializada da UFABC Science.\nTriagem: curiosidade 75 (Explora como o vento estelar de anãs M afeta as interações magnéticas e habitabilidade de exoplanetas.).\nPotencial de curiosidade: 65 — Embora a busca por exoplanetas habitáveis atrase a atenção do público, o foco em detalhes magnéticos, como a superfície de Alfvén e taxas de perda de massa, é excessivamente técnico.\nRelevância científica: 82 — Estudo publicado na Astronomy and Astrophysics que preenche uma lacuna importante sobre a variabilidade temporal do vento estelar em anãs M e seu papel em interações estrela-planeta.\nGrau de novidade: 78 — Apresenta a primeira investigação sistemática sobre como os ventos de anãs M variam em escalas de meses a anos usando 18 mapas magnéticos e simulações 3D.\nPotencial de impacto: 70 — Ajuda a prever e interpretar sinais observacionais de interações estrela-planeta e a avaliar a habitabilidade planetary em torno de anãs M.\nQualidade das evidências: 85 — Artigo verificado por revisão por pares em periódico consolidado, integrando dados observacionais de campos magnéticos a modelos computacionais 3D.",
+      "1839": "PUBLICAR (77.5)\nNota 78: publicar.\nIA: A pesquisa traz dados observacionais inéditos e relevantes sobre a taxa de crescimento de buracos negros supermassivos durante fusões galácticas, com implicações diretas para a astronomia de ondas gravitacionais e observações do James Webb. Por se tratar de um preprint do arXiv ainda não revisado por pares, o texto deve explicitar essa limitação ao leitor. No geral, o tema possui alto apelo de curiosidade e forte relevância científica, justificando a publicação.\nTriagem: curiosidade 82 (Investiga como colisões de galáxias alimentam e fazem crescer buracos negros supermassivos no universo.).\nPotencial de curiosidade: 78 — A relação entre a colisão de galáxias e o 'banquete' que alimenta buracos negros supermassivos desperta grande curiosidade no público interessado em astrofísica.\nRelevância científica: 82 — A pesquisa preenche uma lacuna observacional importante sobre taxas de acréscimo e crescimento de massa de buracos negros usando dados do Sloan Digital Sky Survey.\nGrau de novidade: 78 — Fornece medições diretas e quantitativas da razão de Eddington e do ganho de massa durante fusões galácticas, comparando fusões e não-fusões de forma inédita.\nPotencial de impacto: 80 — Os achados ajudam a explicar buracos negros massivos detectados pelo telescópio James Webb e preveem ondas gravitacionais mais intensas para detectores como LISA e PTAs.\nQualidade das evidências: 60 — O estudo baseia-se em observações do SDSS com método virial bem estabelecido, mas trata-se de um preprint no arXiv que ainda não passou por revisão por pares.",
+      "1871": "REJEITAR (58.0)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: não apresenta novidade relevante.\nIA: A pesquisa é essencialmente uma revisão narrativa de literatura sobre a bactéria Staphylococcus caprae com dados complementares de ribotipagem. Por ser um trabalho altamente específico de microbiologia clínica e sem um resultado inédito ou de alto impacto, não atinge os critérios de curiosidade e novidade para virar matéria na UFABC Science.\nTriagem: curiosidade 72 (Examina uma bactéria de origem animal que emergiu como patógeno causador de infecções graves em humanos.).\nPotencial de curiosidade: 50 — Trata-se de uma revisão sobre um patógeno específico e técnico, de pouco apelo para leitores sem formação na área.\nRelevância científica: 70 — Sintetiza conhecimentos relevantes sobre a bactéria, seus fatores de virulência e resistência a antibióticos sob o conceito One Health.\nGrau de novidade: 45 — É primordialmente uma revisão de literatura que compila estudos anteriores, acompanhada apenas de dados complementares locais.\nPotencial de impacto: 60 — Pode auxiliar no diagnóstico microbiológico clínico e no entendimento de infecções zoonóticas ortopédicas, mas tem potencial transformador limitado.\nQualidade das evidências: 75 — Publicado em periódico revisado por pares (Antibiotics), mas a metodologia principal é de revisão narrativa.",
+      "1938": "REJEITAR (55.7)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: não apresenta novidade relevante.\nIA: O artigo não deve ser selecionado para publicação na UFABC Science por se tratar de uma revisão teórica extremamente técnica sobre a biologia da leucemia mieloide aguda. O texto não apresenta uma nova descoberta experimental própria e possui um público-alvo prioritariamente acadêmico e clínico. Não cumpre o critério editorial de desperta curiosidade geral ou apresentar um resultado inédito transformador.\nTriagem: curiosidade 78 (Revela como mecanismos não genéticos permitem que a leucemia persista mesmo com genomas idênticos.).\nPotencial de curiosidade: 45 — O tema é focado em detalhes moleculares e hematológicos muito específicos, com baixo apelo de curiosidade para o público geral não especializado.\nRelevância científica: 72 — A revisão consolida dados multi-ômicos e de célula única sobre resistência em LMA, oferecendo uma perspectiva útil para a pesquisa em oncologia.\nGrau de novidade: 40 — Sendo uma revisão de literatura, o estudo sintetiza e estrutura conceitos e evidências já existentes, sem apresentar novos dados experimentais inéditos.\nPotencial de impacto: 58 — Pode orientar futuras estratégias terapêuticas adaptativas e o desenho de ensaios clínicos, mas traz um impacto prático indireto.\nQualidade das evidências: 75 — Trabalho revisado por pares e publicado em periódico especializado reconhecido.",
+      "1960": "PUBLICAR (78.3)\nNota 78: publicar.\nIA: A pesquisa merece publicação por apresentar uma aplicação tecnológica prática e acessível na detecção precoce de Alzheimer e demência. O estudo combina alto rigor científico (baseado na coorte de Framingham) com um achado claro: o teste digital revela alterações sutis que escapam aos testes tradicionais. É um excelente exemplo de como a tecnologia pode aprimorar a neuropsicologia de forma compreensível para o público geral.\nTriagem: curiosidade 84 (Mostra como a análise digital do simples ato de desenhar um relógio detecta risco de Alzheimer em pessoas assintomáticas.).\nPotencial de curiosidade: 72 — A possibilidade de detectar riscos de Alzheimer através da análise digital de um simples desenho de relógio instiga a curiosidade do leitor leigo.\nRelevância científica: 85 — Trabalho apoiado na consagrada coorte do Framingham Heart Study, analisando 1.691 participantes com ajustes para APOE ε4 e múltiplos fatores de risco.\nGrau de novidade: 75 — Demonstra que a digitalização do teste do relógio captura nuances de processamento motor e espacial independentes do desempenho nos testes tradicionais em papel.\nPotencial de impacto: 80 — Pode viabilizar ferramentas de triagem cognitiva precoce, rápidas e escaláveis no rastreamento de riscos de demência antes de sintomas clínicos graves.\nQualidade das evidências: 85 — Estudo populacional longitudinal e transversal publicado no periódico Neurology, revisado por pares e com controle analítico rigoroso.",
+      "1962": "REJEITAR (71.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do elevado rigor metodológico e da importância acadêmica da publicação na Neurology, o estudo foca no refinamento estatístico e neuropsicológico da triagem de risco pré-clínico. Por ser uma contribuição incremental e altamente específica para a área médica, não atinge o limiar de curiosidade e surpresa exigido pela linha editorial da UFABC Science.\nTriagem: curiosidade 75 (Mapeia perfis sutis de desempenho cognitivo em idosos saudáveis para prever risco futuro de demência.).\nPotencial de curiosidade: 62 — O tema de detecção precoce de demência é relevante, mas a divisão de desempenho neuropsicológico em perfis sutis é um detalhe técnico com baixo apelo de novidade surpreendente para o leitor leigo.\nRelevância científica: 82 — Trata-se de um estudo de coorte longitudinal com 4.737 participantes acompanhados ao longo de anos, combinando dados neuropsicológicos com biomarcadores plasmáticos e de imagem.\nGrau de novidade: 68 — Aplica análise de perfis latentes para categorizar variações sutis no estado cognitivo assintomático, refinando o mapeamento pré-clínico existente.\nPotencial de impacto: 70 — Pode contribuir para aprimorar critérios de triagem pré-clínica e desenho de ensaios voltados para fases iniciais de declínio cognitivo.\nQualidade das evidências: 83 — Estudo observacional publicado em periódico revisado por pares (Neurology), com amostra expressiva, reportando adequadamente as limitações de amostragem e necessidade de mais domínios.",
+      "1968": "PRIORIDADE MÁXIMA (86.8)\nNota 87: prioridade máxima.\nIA: A pesquisa merece destaque por apresentar uma descoberta altamente contra-intuitiva e respaldada por dados robustos de actigrafia e amostragem diversificada. Publicado na PNAS e devidamente revisado por pares, o trabalho cumpre com rigidez os critérios de acessibilidade e fascínio científico exigidos pela UFABC Science. É um candidato exemplar para despertar a curiosidade do leitor sem recorrer ao sensacionalismo.\nTriagem: curiosidade 92 (Revela uma conexão surpreendente e pouco intuitiva entre os padrões de sono humano e a gravidade lunar.).\nPotencial de curiosidade: 92 — A ideia de que a gravidade da Lua e do Sol afeta diretamente os horários de sono humano e de primatas é extremamente surpreendente e desperta enorme fascínio no público geral.\nRelevância científica: 88 — O estudo analisa mais de 12.500 noites de dados de actigrafia em populações humanas distintas e primatas em laboratório, publicado em periódico de alto impacto (PNAS).\nGrau de novidade: 85 — Desafia a visão de que apenas a luz do luar regula esses ciclos, propondo a gravidade lunissolar como uma pista geofísica não visual conservada na evolução.\nPotencial de impacto: 78 — Pode reformular teorias de cronobiologia e compreensão dos ritmos circadianos e ultradianos em humanos e outros mamíferos.\nQualidade das evidências: 85 — Trabalho revisado por pares com amostragem longitudinal expressiva e controle de variáveis luminosas em primatas, embora limitações metodológicas sobre o mecanismo biofísico exato permaneçam.",
+      "2044": "PUBLICAR (79.2)\nNota 79: publicar.\nIA: A pesquisa merece virar matéria na UFABC Science por trazer dados inéditos e globais sobre a distribuição de CO2 na lua Europa a partir do telescópio JWST. O achado reforça a hipótese de uma origem endógena do carbono associada a terrenos caóticos, um tema de alto interesse para o público entusiasta da exploração espacial. Como ressalva editorial obrigatória, a matéria deve informar claramente que o trabalho é um preprint que ainda não passou por revisão por pares.\nTriagem: curiosidade 85 (Observações do JWST indicam fonte interna de carbono em Europa, reforçando o fascínio sobre a habitabilidade do oceano subsuperficial da lua.).\nPotencial de curiosidade: 85 — Descobertas sobre a química da superfície e o potencial oceano interior da lua Europa despertam grande curiosidade sobre a habitabilidade de mundos gelados.\nRelevância científica: 80 — O estudo fornece as primeiras restrições espaciais e espectrais globais obtidas pelo JWST sobre a distribuição do CO2 em Europa.\nGrau de novidade: 82 — Trata-se da primeira observação de cobertura total da superfície de Europa para CO2 com o instrumento NIRSpec do JWST, revelando variações espectrais inéditas.\nPotencial de impacto: 75 — Os dados servirão para orientar novos experimentos de laboratório e a interpretação geoquímica da composição de Europa.\nQualidade das evidências: 60 — Embora baseado em dados observacionais de alta sensibilidade do JWST, o trabalho é um preprint disponibilizado no arXiv e ainda não passou por revisão por pares.",
+      "2122": "PUBLICAR (75.3)\nNota 75: publicar.\nIA: A pesquisa aborda um tema de alto apelo para o público geral — a busca por mundos habitáveis em sistemas de duas estrelas — combinado com rigor metodológico publicado em periódico de referência. Embora seja uma análise baseada em simulações numéricas de sistemas específicos, traz implicações diretas para a seleção de alvos de futuros telescópios espaciais. A matéria atende aos critérios da UFABC Science por aliar curiosidade e utilidade científica.\nTriagem: curiosidade 85 (Simula a estabilidade orbital e a habitabilidade de planetas situados em sistemas de estrelas duplas.).\nPotencial de curiosidade: 78 — A possibilidade de planetas habitáveis orbitando duas estrelas desperta forte interesse no público leigo, remetendo a cenários clássicos de ficção científica.\nRelevância científica: 76 — Trabalho publicado no The Astrophysical Journal que contribui para a astrofísica ao definir parâmetros de estabilidade orbital em sistemas estelares múltiplos próximos.\nGrau de novidade: 70 — Mapeia detalhadamente o efeito da inclinação orbital na estabilidade de zonas habitáveis em sistemas binários específicos próximos da Terra.\nPotencial de impacto: 73 — Oferece critérios práticos para otimizar a lista de alvos de futuras missões espaciais de busca por exoplanetas, como o Habitable Worlds Observatory.\nQualidade das evidências: 80 — Artigo revisado por pares em periódico de alto impacto, fundamentado em simulações numéricas, embora limitado a modelos teóricos sem observação direta de exoplanetas nesses sistemas.",
+      "2147": "REJEITAR (75.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa possui alto rigor científico e resolve uma aparente contradição teórica sobre a matéria escura no modelo ΛCDM. Contudo, trata-se de um trabalho altamente especializado focado em curvas de rotação e simulações hidrodinâmicas, tornando o apelo de curiosidade para o leitor geral da UFABC Science limitado. A inclusão da flag 'especifico_demais' reflete essa natureza técnica, sugerindo que a matéria não seria de apelo amplo, embora seja um avanço científico sólido.\nTriagem: curiosidade 70 (Simulações de matéria escura que resolvem discrepâncias astrofísicas clássicas em galáxias.).\nPotencial de curiosidade: 68 — O mistério da matéria escura desperta interesse geral, porém o trabalho foca em uma reconciliação técnica de perfis de densidade e simulações, algo bastante abstrato para leitores leigos.\nRelevância científica: 85 — Publicado no Astronomy & Astrophysics e revisado por pares, o estudo aborda diretamente dois dos maiores desafios de pequena escala ao modelo padrão da cosmologia.\nGrau de novidade: 72 — Traz uma análise comparativa abrangente cobrindo seis ordens de magnitude em massa estelar e demonstra que discrepâncias anteriores decorriam de incertezas cinemáticas e massa bariônica.\nPotencial de impacto: 75 — Reforça a validade do modelo ΛCDM e orienta como a retroalimentação estelar em simulações de formação galáctica deve ser modelada.\nQualidade das evidências: 85 — Estudo observacional publicado em periódico rigoroso, comparando dados de amostra curada com três conjuntos de simulações hidrodinâmicas independentes (NIHAO, FIRE-2 e EDGE).",
+      "2150": "REJEITAR (66.7)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora a pesquisa possua rigor científico comprovado e publicação em periódico relevante (eLife), seu foco principal é o estabelecimento de parâmetros metodológicos de triagem comportamental em primatas. O artigo é altamente técnico e específico para pesquisadores da área de testes pré-clínicos, carecendo do elemento de surpresa ou fascínio necessário para o público geral da UFABC Science. Por se tratar de uma contribuição técnica incremental, a matéria não deve ser publicada.\nTriagem: curiosidade 65 (Perfilamento comportamental automatizado em saguis é interessante para neurociência, mas foca bastante em metodologia.).\nPotencial de curiosidade: 55 — O estudo foca no mapeamento e padronização comportamental de saguis, assunto de forte apelo metodológico técnico, mas com baixo fator de surpresa para o leitor leigo.\nRelevância científica: 78 — Publicado na eLife com revisão por pares verificada, o trabalho oferece uma base de dados robusta para refinar o uso de primatas não humanos em pesquisas neurológicas.\nGrau de novidade: 62 — Apresenta um conjunto multimodal de dados para traçar fenótipos de controle, representando um avanço incremental e metodológico para testes pré-clínicos.\nPotencial de impacto: 65 — Possui potencial para melhorar o delineamento de testes pré-clínicos de terapias para transtornos cerebrais, reduzindo variabilidades de interpretação.\nQualidade das evidências: 85 — Trata-se de estudo em animais publicado em periódico de prestígio com revisão por pares; contudo, limitações metodológicas específicas não foram abordadas nos dados.",
+      "2177": "PUBLICAR (80.4)\nNota 80: publicar.\nIA: A pesquisa merece publicação por apresentar uma descoberta surpreendente que relaciona a ação da insulina no cérebro ao aprimoramento da memória em modelos animais. O trabalho possui sólido rigor científico e boa capacidade de gerar curiosidade no público geral. Como se trata de um estudo em camundongos, a cobertura deve deixar clara essa limitação e evitar extrapolações para recomendações clínicas.\nTriagem: curiosidade 82 (Descreve como enzimas específicas no cérebro regulam a captação de glicose e alteram diretamente o comportamento.).\nPotencial de curiosidade: 78 — A conexão entre o processamento de insulina/glicose no cérebro e o aumento da capacidade de memória e aprendizado atiça a curiosidade do leitor comum.\nRelevância científica: 85 — Estudo robusto publicado em periódico reconhecido (eLife), desvendando a via molecular da quinase WNK no tráfego do transportador GLUT4 no tecido neuronal.\nGrau de novidade: 80 — Identifica um novo papel para o controle das quinases WNK na modulação da sinalização insulínica central e em comportamentos associados à memória e ansiedade.\nPotencial de impacto: 75 — Pode abrir caminhos para investigações de alvos terapêuticos em doenças neurológicas e metabólicas no futuro, embora ainda seja uma descoberta pré-clínica.\nQualidade das evidências: 85 — Pesquisa revisada por pares com testes in vivo em camundongos e em fatias de hipocampo/neurônios corticais. As limitações metodológicas não foram informadas na fonte."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 10,
+    "contents_generated": 2,
+    "verification_passed": 1,
+    "verification_warning": 1,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2023,
+      "informacao_insuficiente": 67,
+      "ja_aprovado": 16,
+      "rejeitado_pela_curadoria": 59,
+      "sem_alteracoes": 12,
+      "bloqueado_por_verificacao": 2,
+      "abaixo_do_corte_editorial": 1,
+      "limite_de_processamento": 5
+    },
+    "markdown_files": [
+      "persist/data/editorial/pending/article-1968.md",
+      "persist/data/editorial/pending/article-1037.md"
+    ]
+  },
+  "errors": [
+    "artigo 2177: Provedor indisponível: HTTP 429",
+    "artigo 138: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 796: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2044: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1780: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1960: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1839: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1606: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": [
+    "Lacuna desde a última coleta (2026-11-30): janela ampliada para começar em 2026-11-30."
+  ]
+}

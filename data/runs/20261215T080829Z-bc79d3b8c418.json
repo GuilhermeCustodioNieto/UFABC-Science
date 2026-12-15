@@ -1,0 +1,156 @@
+{
+  "run_id": "bc79d3b8c418",
+  "status": "partial_success",
+  "started_at": "2026-12-15T08:08:29+00:00",
+  "duration_seconds": 1867.38,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "collect",
+      "enrich",
+      "classify",
+      "score",
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "collection_window": [
+      "2026-12-08",
+      "2026-12-15"
+    ],
+    "articles_found": 393,
+    "articles_new": 391,
+    "articles_duplicate": 2,
+    "possible_duplicates": 2,
+    "collection_errors": 0,
+    "failed_sources": [],
+    "per_source": [
+      {
+        "source": "openalex",
+        "collected": 99,
+        "inserted": 99,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 2,
+        "invalid": 0,
+        "requests": 8,
+        "errors": []
+      },
+      {
+        "source": "pubmed",
+        "collected": 96,
+        "inserted": 95,
+        "updated": 0,
+        "ignored": 1,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 6,
+        "errors": []
+      },
+      {
+        "source": "arxiv",
+        "collected": 98,
+        "inserted": 98,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "collected": 100,
+        "inserted": 99,
+        "updated": 1,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      }
+    ],
+    "crossref_checked": 50,
+    "crossref_confirmed": 0,
+    "articles_classified": 341,
+    "articles_without_category": 289,
+    "classification_uncertain": 48,
+    "articles_scored": 391,
+    "curation_backlog": 5,
+    "curation_triaged": 100,
+    "curated": 13,
+    "curation_decisions": {
+      "publish": 5,
+      "priority": 1,
+      "reject": 6,
+      "consider": 1
+    },
+    "curation_rejected": 6,
+    "curation_approved": 7,
+    "curation_explanations": {
+      "2214": "AVALIAR SE HOUVER ESPAÇO (73.2)\nNota 73: avaliar se houver espaço.\nIA: A pesquisa apresenta um conceito fascinante sobre como a destruição interna de estrelas por buracos negros primordiais pode ajudar a desvendar a matéria escura. Embora o trabalho seja um preprint sem revisão por pares e ofereça apenas uma restrição parcial (excluindo limites acima de 78% para a faixa de 10^19 g), o método inovador e o rigor da análise de dados do Hubble justificam a cobertura com a devida ressalva sobre o status de publicação.\nTriagem: curiosidade 78 (Proposta teórica instigante que usa a captura por estrelas para tentar rastrear buracos negros primordiais como matéria escura.).\nPotencial de curiosidade: 78 — A ideia de buracos negros devorando estrelas a partir do seu interior para investigar a natureza da matéria escura é instigante e desperta a curiosidade do leitor comum.\nRelevância científica: 75 — Traz uma modelagem astrofísica bem estruturada que combina mecanismos teóricos de acréscimo e dados observacionais do Hubble para restringir candidatos a matéria escura.\nGrau de novidade: 75 — Apresenta um método novo para impor limites à massa de buracos negros primordiais utilizando a função de massa estelar em galáxias anãs ultra-tênues.\nPotencial de impacto: 68 — Ajuda a fechar a janela de massa restante para buracos negros primordiais como matéria escura, embora o resultado seja um limite nulo (não observação do fenômeno).\nQualidade das evidências: 58 — O trabalho é uma tese disponibilizada em servidor de preprints (arXiv) e ainda não passou por processo de revisão por pares.",
+      "2278": "PRIORIDADE MÁXIMA (87.0)\nNota 87: prioridade máxima.\nIA: O artigo traz uma contribuição extraordinária sobre a emergência de sociedades híbridas entre humanos e inteligências artificiais. Ao demonstrar experimentalmente que a interação entre humanos e algoritmos supera as limitações de ambos em criatividade e continuidade narrativa, o trabalho combina alto valor científico com apelo imediato ao público leitor da UFABC Science. A publicação no PNAS e a robustez da amostra garantem o rigor necessário para aprovação.\nTriagem: curiosidade 86 (Experimento de grande escala demonstrando como a interação entre humanos e milhares de IA afeta a criatividade coletiva.).\nPotencial de curiosidade: 88 — O achado de que redes exclusivas de IA perdem o fio da meada narrativo, enquanto a colaboração entre humanos e IA gera resultados simultaneamente mais criativos e coerentes desperta grande interesse do público.\nRelevância científica: 88 — Estudo experimental de grande escala com 1.473 participantes humanos e 8.590 agentes de IA, utilizando análise semântica computacional e publicado no periódico PNAS.\nGrau de novidade: 85 — Mapeia pela primeira vez como estratégias gerativas complementares entre humanos e diferentes modelos de linguagem (GPT e Claude) afetam a inteligência coletiva e a diversidade cultural em redes.\nPotencial de impacto: 84 — Oferece fundamentação empírica para o design de sistemas colaborativos entre humanos e IA, influenciando o futuro do trabalho criativo e da comunicação digital.\nQualidade das evidências: 90 — Artigo revisado por pares publicado na PNAS, com metodologia experimental rigorosa e amostra expressiva de humanos e agentes autônomos.",
+      "2284": "REJEITAR (69.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de a pesquisa possuir bom rigor metodológico e publicação revisada por pares na área de interação humano-computador, o resultado final é específico e incremental. O dilema entre relaxamento e desempenho cognitivo em ambientes virtuais gamificados atende a um público técnico de desenvolvedores, não atingindo o patamar de curiosidade e impacto amplo exigidos pela UFABC Science.\nTriagem: curiosidade 81 (Explora como a inclusão de jogos e interatividade em ambientes de natureza virtual afeta o relaxamento e o tédio humano.).\nPotencial de curiosidade: 65 — O achado de que pontuar ou cumprir metas em ambientes virtuais de natureza prejudica o relaxamento é intuitivo, embora interessante para entusiastas de tecnologia e psicologia.\nRelevância científica: 75 — Estudo experimental bem delineado com metodologia mista (quantitativa e entrevistas) fundamentado na Teoria da Restauração da Atenção e publicado em periódico especializado.\nGrau de novidade: 68 — Examina um aspecto específico (tarefas direcionadas a metas vs. exploração livre) dentro de uma linha de pesquisa já existente sobre restauração da natureza em realidade virtual.\nPotencial de impacto: 62 — Fornece diretrizes úteis para designers de sistemas de realidade virtual e jogos terapêuticos, mas possui alcance prático limitado ao nicho de desenvolvimento de software.\nQualidade das evidências: 80 — Artigo publicado em periódico revisado por pares (ACM Transactions on Applied Perception) com experimento intrassujeitos e triangulação qualitativa.",
+      "2313": "REJEITAR (61.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta dados preliminares positivos sobre o uso de sacituzumabe govitecana em câncer de ovário resistente a platina. No entanto, o ensaio de fase II avaliou apenas 20 pacientes em um estudo de braço único, sem grupo controle. Além disso, o tema é altamente específico da prática médica oncologia, carecendo do fator de curiosidade ampla necessário para a linha editorial da UFABC Science.\nTriagem: curiosidade 74 (Avalia um novo tratamento promissor com anticorpo-droga conjugado para um tipo resistente de câncer de ovário.).\nPotencial de curiosidade: 45 — Trata-se de um ensaio de fármaco com métricas muito específicas de oncologia, apresentando baixo apelo de curiosidade para o leitor leigo ou não especializado.\nRelevância científica: 75 — Estudo publicado em periódico revisado por pares (Cancer), documentando rigorosamente taxas de resposta, sobrevida e eventos adversos.\nGrau de novidade: 65 — Avalia uma nova indicação para o composto em câncer de ovário resistente, representando um avanço incremental de fase II.\nPotencial de impacto: 60 — Apresenta potencial para futuras opções terapêuticas em oncologia, mas os resultados ainda dependem de confirmação em ensaios maiores.\nQualidade das evidências: 70 — Trabalho revisado por pares com metodologia clínica clara, porém limitado pelo tamanho amostral reduzido (n=20) e pelo desenho de braço único sem grupo controle.",
+      "2342": "PUBLICAR (83.5)\nNota 84: publicar.\nIA: A pesquisa merece destaque por apresentar uma descoberta altamente surpreendente e contraintuitiva sobre a relação entre o sistema imune periférico e a patologia do Alzheimer. Com respaldo de publicação em periódico de alto impacto (PNAS) e metodologia rigorosa em modelos animais, o trabalho instiga a curiosidade do leitor e contribui para a compreensão da neuroimunologia.\nTriagem: curiosidade 89 (Descoberta surpreendente e contraintuitiva de que infecções virais periféricas podem reduzir placas de Alzheimer em camundongos.).\nPotencial de curiosidade: 88 — A ideia contraintuitiva de que uma infecção viral respiratória ou sistêmica possa reduzir placas amiloides e melhorar temporariamente a memória desperta forte curiosidade no público geral.\nRelevância científica: 85 — Estudo publicado na PNAS que documenta detalhadamente a remodelagem imune no cérebro e a ativação da micróglia sem infecção direta do parênquima cerebral.\nGrau de novidade: 82 — Revela um mecanismo inesperado conectando a resposta antiviral sistêmica à dinâmica de placas de beta-amiloide, desafiando a visão tradicional sobre o impacto de infecções periféricas.\nPotencial de impacto: 80 — Abre novas rotas de pesquisa para entender a modulação da micróglia e intervenções neuroimunes no tratamento do Alzheimer.\nQualidade das evidências: 75 — Trabalho revisado por pares conduzido com rigor metodológico em modelos de camundongos 5xFAD, com a limitação explícita de ser um estudo em animais.",
+      "2345": "PUBLICAR (77.4)\nNota 77: publicar.\nIA: A pesquisa merece publicação por traduzir um conceito abstrato e fascinante — como a imaginação funciona no cérebro — em descobertas neurais concretas e compreensíveis. A demonstração de que a imaginação expressiva exige 'desativar' parcialmente o controle atencional sobre a Rede de Modo Padrão atende ao critério de despertar a reflexão do leitor sobre o funcionamento da própria mente. Trata-se de um artigo com rigor acadêmico verificado e alto potencial de divulgação científica acessível.\nTriagem: curiosidade 85 (Revela como o cérebro diferencia neurologicamente a imaginação usada para resolver problemas da imaginação criativa e expressiva.).\nPotencial de curiosidade: 78 — Compreender como o cérebro alterna entre resolver problemas e criar histórias de forma livre desperta forte curiosidade no público geral.\nRelevância científica: 80 — O estudo fornece evidências neurobiológicas para mapear diferentes tipos de imaginação usando fMRI e análise de conectividade de rede em periódico revisado por pares.\nGrau de novidade: 75 — Diferencia experimentalmente as bases neurais da imaginação instrumental versus expressiva, avançando sobre o conhecimento prévio da Rede de Modo Padrão.\nPotencial de impacto: 70 — Aprofunda a compreensão neurocientífica da cognição e criatividade humana, embora os desdobramentos práticos ou tecnológicos imediatos sejam limitados.\nQualidade das evidências: 85 — Estudo publicado em periódico científico com revisão por pares confirmada, fundamentado em dados comportamentais e neuroimagem.",
+      "2347": "PUBLICAR (80.8)\nNota 81: publicar.\nIA: A pesquisa merece publicação por tratar de um tema de alto interesse público e científico — o impacto da alfabetização digital na manipulação política nas redes sociais — amparada por uma metodologia rigorosa e grande amostra. O trabalho explicita de forma transparente suas limitações, como a falta de persistência dos efeitos no longo prazo, cumprindo os critérios de rigor e acessibilidade da UFABC Science.\nTriagem: curiosidade 85 (Experimento mostra que oficinas de alfabetização digital alteram o engajamento com manipulação política emocional em redes sociais.).\nPotencial de curiosidade: 78 — O estudo aborda a dinâmica de interação em redes de vídeos curtos como o TikTok, despertando a curiosidade sobre como pequenos treinamentos mudam o comportamento do usuário diante da manipulação.\nRelevância científica: 85 — Experimento pré-registrado com mais de 4.400 participantes, publicado em um periódico de alto prestígio (PNAS), oferecendo dados comportamentais sólidos.\nGrau de novidade: 78 — Traz evidência comportamental direta em ambiente controlado simulando redes reais para mensurar os efeitos práticos da alfabetização digital sobre o engajamento.\nPotencial de impacto: 80 — Apresenta relevância direta para estratégias de combate à desinformação e regulação de mídias digitais, destacando a necessidade de intervenções contínuas.\nQualidade das evidências: 85 — Artigo revisado por pares, pré-registrado, com amostra robusta e com a limitação metodológica (ausência de efeito no longo prazo) devidamente informada.",
+      "2359": "REJEITAR (67.3)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa possui boa qualidade metodológica e contribui de forma relevante para a imunologia celular. No entanto, por focar detalhadamente em mecanismos bioquímicos in vitro sem uma aplicação imediata ou um fator de surpresa claro para o público geral, enquadra-se como um trabalho específico demais para a linha editorial da UFABC Science.\nTriagem: curiosidade 76 (Explica o mecanismo molecular pelo qual o hiperativamento de uma proteína acelera o envelhecimento e a perda de memória de células T.).\nPotencial de curiosidade: 52 — O tema aborda o envelhecimento do sistema imune, mas o foco em vias de sinalização molecular como RHOA-ROCK e dinâmica do citoesqueleto é técnico e de difícil engajamento para o leigo.\nRelevância científica: 78 — Trabalho sólido utilizando células primárias humanas de doadores de diferentes faixas etárias, sequenciamento de RNA de célula única e validação por inibição farmacológica.\nGrau de novidade: 72 — Mapeia um mecanismo específico que conecta falhas na despolimerização da actina à alteração de destino celular em linfócitos T envelhecidos.\nPotencial de impacto: 64 — Abre caminhos para futuros alvos terapêuticos contra a imunossenescência, contudo os achados ainda são estritamente preliminares e in vitro.\nQualidade das evidências: 82 — Estudo publicado em periódico revisado por pares com abordagens experimentais bem delineadas e controle de variáveis bioquímicas.",
+      "2416": "PUBLICAR (77.2)\nNota 77: publicar.\nIA: O trabalho apresenta resultados científicos relevantes ao utilizar os primeiros dados do Telescópio Espacial Nancy Grace Roman para mostrar divergências entre observações e simulações teóricas de evolução galáctica. Embora seja um preprint que ainda não passou por revisão por pares, a descoberta atrai a curiosidade sobre a formação do universo e demonstra o potencial de um novo instrumento astronômico. Recomenda-se a publicação, ressaltando o caráter preliminar do manuscrito.\nTriagem: curiosidade 84 (Observação de galáxias massivas inativas no início do universo que desafiam os modelos atuais de evolução cósmica.).\nPotencial de curiosidade: 78 — A existência de galáxias gigantes e 'mortas' tão cedo na história do universo desafia a intuição sobre como estruturas tão massivas puderam se formar rapidamente.\nRelevância científica: 82 — Utiliza dados inéditos do telescópio Roman para testar e confrontar diretamente sete modelos de simulação de formação de galáxias de última geração.\nGrau de novidade: 80 — É uma das primeiras demonstrações do uso dos dados de comissionamento do telescópio Nancy Grace Roman para mapear galáxias quiescentes massivas.\nPotencial de impacto: 75 — Oferece restrições importantes para refinar e corrigir os modelos teóricos de evolução galáctica no meio-dia cósmico.\nQualidade das evidências: 60 — O estudo é um preprint disponibilizado no arXiv e ainda não passou pelo processo formal de revisão por pares.",
+      "2517": "REJEITAR (69.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora a pesquisa aborde a fascinante composição do núcleo de Marte, o resultado central resume-se a um ajuste técnico em modelos computacionais para conciliar medições de rotação. Além disso, os próprios autores ressaltam que os achados não estabelecem de forma única a presença de um núcleo sólido. Por ser excessivamente específico e incremental para o leitor geral da UFABC Science, o trabalho não é recomendado para publicação.\nTriagem: curiosidade 86 (Descoberta fascinante que fornece evidências da existência de um núcleo interno sólido no interior de Marte.).\nPotencial de curiosidade: 68 — A estrutura interna de Marte desperta o interesse do público, mas o foco técnico em parâmetros de nutação e achatamento do núcleo torna o apelo direto mais limitado.\nRelevância científica: 74 — O estudo aborda uma discrepância real entre dados de rotação (RISE) e dados sísmicos (InSight), oferecendo um ajuste relevante aos modelos geofísicos marcianos.\nGrau de novidade: 67 — Propõe um ajuste metodológico no parâmetro de achatamento do limite núcleo-manto para alinhar simulações com observações anteriores.\nPotencial de impacto: 60 — Impacta a compreensão teórica e os modelos da geofísica planetária de Marte, mas não gera novas tecnologias nem altera fundamentalmente o estado da área.\nQualidade das evidências: 85 — Estudo publicado em periódico revisado por pares, com metodologia computacional clara e apresentação explícita das limitações da conclusão.",
+      "2523": "REJEITAR (69.7)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora a pesquisa traga uma contribuição inédita e metodologicamente sólida para a astrofísica estelar ao identificar uma anã branca de extrema baixa massa como companheira de WOCS,6008, o tópico é extremamente específico. O mecanismo de enriquecimento de lítio via transferência de massa não desperta fascínio imediato nem curiosidade ampla no público leigo da UFABC Science. Por ser um trabalho técnico direcionado a especialistas da área, recomenda-se a não publicação.\nTriagem: curiosidade 72 (Investigação astronômica interessante sobre a origem enigmática de estrelas raras ricas em lítio.).\nPotencial de curiosidade: 60 — Embora a origem das estrelas ricas em lítio seja uma questão intrigante da astronomia, os detalhes sobre transferência de massa e espectrotoscopia em sistemas binários específicos são muito técnicos para o público geral.\nRelevância científica: 78 — O estudo foi publicado na revista Astronomy & Astrophysics com revisão por pares e utiliza dados fotométricos e espectroscópicos multicomprimento de onda de diversas missões espaciais para confirmar uma hipótese astrofísica.\nGrau de novidade: 75 — Trata-se da primeira detecção direta do fluxo ultravioleta de uma companheira compacta em uma estrela rica em lítio no aglomerado M67.\nPotencial de impacto: 58 — O avanço contribui para a compreensão da evolução estelar e da química de sistemas binários, mas seu impacto se restringe a um nicho especializado da astrofísica.\nQualidade das evidências: 85 — Baseia-se em dados observacionais de alta resolução e fotometria UV de missões consolidadas (UVIT, GALEX, Swift) com análise rigorosa da distribuição de energia espectral.",
+      "2577": "REJEITAR (73.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de seu rigor científico e de ter sido publicado em um periódico de alto prestígio (Physical Review B), a pesquisa é extremamente específica e teórica, focada em simulações computacionais de sistemas magnéticos frustrados. O tema carece de apelo direto ou facilidade de tradução para o público geral da UFABC Science, não atingindo o patamar de curiosidade e impacto amplo exigido pela publicação.\nTriagem: curiosidade 73 (Apresenta sistemas tridimensionais de 'gelo de spin' criados a partir de sólidos platônicos e arquimedianos com comportamento térmico exótico.).\nPotencial de curiosidade: 68 — A aplicação de conceitos geométricos clássicos como sólidos de Platão em sistemas magnéticos é instigante, mas o tema de gelos de spin é altamente abstrato para o leitor comum.\nRelevância científica: 80 — Estudo computacional robusto publicado no Physical Review B, estabelecendo novos fundamentos teóricos para sistemas magnéticos frustrados em três dimensões.\nGrau de novidade: 82 — Expande o estudo de gelos de spin artificiais de duas para três dimensões em geometrias fechadas, revelando a emergência intrínseca de coexistência de fases.\nPotencial de impacto: 58 — Trata-se de física fundamental e teórica; o impacto em tecnologias aplicadas depende de futuras demonstrações experimentais.\nQualidade das evidências: 75 — Artigo revisado por pares baseado em simulações extensas de Monte Carlo, embora ainda restrito ao campo computacional sem testes físicos em laboratório.",
+      "2585": "PUBLICAR (79.9)\nNota 80: publicar.\nIA: A pesquisa merece publicação por apresentar uma aplicação inovadora de edição genômica capaz de acelerar diagnósticos de imunodeficiências graves. O estudo combina alto rigor acadêmico com uma solução prática para o desafio clínico de interpretar mutações genéticas raras. Além disso, demonstra o potencial da biotecnologia em mapear previamente consequências funcionais de variantes genéticas no corpo humano.\nTriagem: curiosidade 84 (Uso inovador de CRISPR para mapear centenas de mutações genéticas e prever precocemente uma imunodeficiência grave.).\nPotencial de curiosidade: 70 — A capacidade de antecipar quais mutações provocam uma doença grave antes mesmo de o paciente se manifestar desperta interesse geral, embora o foco genético seja bastante específico.\nRelevância científica: 88 — Estudo robusto publicado em periódico revisado por pares que valida funcionalmente mutações em células-tronco hematopoiéticas humanas primárias.\nGrau de novidade: 82 — Aplicação inédita de edição de saturação por CRISPR em células imunes primárias para construir um mapa funcional a priori de mutações no gene IL2RG.\nPotencial de impacto: 80 — Pode acelerar significativamente o diagnóstico diferencial e a conduta clínica de erros inatos da imunidade, além de ser adaptável para outros genes de doenças raras.\nQualidade das evidências: 85 — Artigo de periódico com revisão por pares verificada e validação experimental das variantes em modelos celulares humanos adequados."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 10,
+    "contents_generated": 0,
+    "verification_passed": 0,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2347,
+      "informacao_insuficiente": 76,
+      "ja_aprovado": 19,
+      "rejeitado_pela_curadoria": 104,
+      "sem_alteracoes": 22,
+      "bloqueado_por_verificacao": 5,
+      "abaixo_do_corte_editorial": 1,
+      "limite_de_processamento": 2
+    },
+    "markdown_files": []
+  },
+  "errors": [
+    "artigo 2374: Provedor indisponível: ReadTimeout: The read operation timed out",
+    "artigo 2317: Provedor indisponível: HTTP 429",
+    "artigo 2278: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2342: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2347: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2585: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2345: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2416: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2122: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1958: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1244: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2214: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

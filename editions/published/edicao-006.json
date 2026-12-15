@@ -1,0 +1,35 @@
+{
+  "schema": "ufabc-science/edition-publication@1",
+  "edition_number": 6,
+  "slug": "edicao-006",
+  "title": "UFABC Science — Edição 006",
+  "week": "2026-W51",
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "published_at": "2026-12-15T08:39:37.777145+00:00",
+  "published_by": "Publicação automática",
+  "introduction": "Nesta edição, reunimos 2 pesquisas recentes em Medicina e Biotecnologia e Intersecções Científicas.\n\nOs resumos foram escritos por inteligência artificial a partir dos dados públicos de cada estudo e só entraram na edição depois de passar por todas as checagens automáticas de fidelidade (números, autores, DOI, link e identificação de preprints). **Não houve revisão humana.** Consulte sempre a pesquisa original pelo link em cada texto.",
+  "introduction_reviewer": "Publicação automática",
+  "items": [
+    {
+      "position": 1,
+      "article_id": 1488,
+      "editorial_section": "medicina-e-biotecnologia",
+      "review_id": 68,
+      "content_hash": "c564d6be250a23914ec659c6bfeb0472d79bb0d6e3de82caf2e3b6ffefe2e647",
+      "reviewer": "Publicação automática",
+      "doi": "10.1158/0008-5472.can-25-4543",
+      "title": "CRISPR Screening Reveals SAA1-Driven Neutrophil Extracellular Traps Promote CD8+ T-cell Dysfunction in Renal Cell Carcinoma"
+    },
+    {
+      "position": 2,
+      "article_id": 1606,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 60,
+      "content_hash": "cfa8f7e8dcbbf3eca53d4b384ba67b1b33c8b1f3dbfa6dc5dbbf0a133bca24d7",
+      "reviewer": "Publicação automática",
+      "doi": "10.1007/s11571-026-10590-5",
+      "title": "Hebbian consolidation during sleep drives the semantization of episodic sequences: a neurocomputational model."
+    }
+  ]
+}

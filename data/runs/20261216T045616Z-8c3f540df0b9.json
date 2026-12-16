@@ -1,0 +1,61 @@
+{
+  "run_id": "8c3f540df0b9",
+  "status": "partial_success",
+  "started_at": "2026-12-16T04:56:16+00:00",
+  "duration_seconds": 462.51,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [],
+    "curation_backlog": 10,
+    "ai_provider": "openai_compatible",
+    "articles_selected": 10,
+    "contents_generated": 3,
+    "verification_passed": 2,
+    "verification_warning": 0,
+    "verification_failed": 1,
+    "generation_skipped": {
+      "aguardando_curadoria": 2347,
+      "informacao_insuficiente": 76,
+      "ja_aprovado": 19,
+      "rejeitado_pela_curadoria": 104,
+      "sem_alteracoes": 22,
+      "bloqueado_por_verificacao": 5,
+      "abaixo_do_corte_editorial": 1,
+      "limite_de_processamento": 2
+    },
+    "markdown_files": [
+      "persist/data/editorial/pending/article-2278.md",
+      "persist/data/editorial/pending/article-2342.md",
+      "persist/data/editorial/pending/article-2347.md"
+    ]
+  },
+  "errors": [
+    "artigo 2585: Provedor indisponível: HTTP 429",
+    "artigo 2345: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2416: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2122: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1958: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1244: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2214: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": [
+    "Curadoria adiada: 10 artigo(s) já curados aguardam redação; a cota de IA desta execução fica para a redação."
+  ]
+}

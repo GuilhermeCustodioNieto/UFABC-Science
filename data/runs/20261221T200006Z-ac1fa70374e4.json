@@ -1,0 +1,152 @@
+{
+  "run_id": "ac1fa70374e4",
+  "status": "partial_success",
+  "started_at": "2026-12-21T20:00:06+00:00",
+  "duration_seconds": 730.14,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "collect",
+      "enrich",
+      "classify",
+      "score",
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "collection_window": [
+      "2026-12-14",
+      "2026-12-21"
+    ],
+    "articles_found": 391,
+    "articles_new": 373,
+    "articles_duplicate": 18,
+    "possible_duplicates": 0,
+    "collection_errors": 0,
+    "failed_sources": [],
+    "per_source": [
+      {
+        "source": "openalex",
+        "collected": 100,
+        "inserted": 94,
+        "updated": 1,
+        "ignored": 5,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 8,
+        "errors": []
+      },
+      {
+        "source": "pubmed",
+        "collected": 94,
+        "inserted": 92,
+        "updated": 2,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 6,
+        "errors": []
+      },
+      {
+        "source": "arxiv",
+        "collected": 99,
+        "inserted": 99,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "collected": 98,
+        "inserted": 88,
+        "updated": 0,
+        "ignored": 10,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      }
+    ],
+    "crossref_checked": 50,
+    "crossref_confirmed": 5,
+    "articles_classified": 340,
+    "articles_without_category": 322,
+    "classification_uncertain": 44,
+    "articles_scored": 373,
+    "curation_backlog": 7,
+    "curation_triaged": 100,
+    "curated": 9,
+    "curation_decisions": {
+      "reject": 7,
+      "publish": 2
+    },
+    "curation_rejected": 7,
+    "curation_approved": 2,
+    "curation_explanations": {
+      "2669": "REJEITAR (65.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta um modelo teórico e computacional abstrato sobre como a criatividade pode ser formalizada via inferência probabilística. Apesar do rigor acadêmico e da publicação revisada por pares, os próprios autores ressaltam que as simulações apenas ilustram o funcionamento das hipóteses teóricas, sem comprovação empírica. Por ser um trabalho conceitual altamente específico e sem resultados práticos imediatos, não atinge os critérios de curiosidade e apelo amplo exigidos pela UFABC Science.\nTriagem: curiosidade 85 (Propõe um modelo computacional e cognitivo para explicar os mecanismos por trás do pensamento criativo humano.).\nPotencial de curiosidade: 65 — Embora o tema da criatividade seja de amplo interesse, a abordagem é altamente formal, abstrata e voltada para a modelagem teórica, o que atrai menos o público leigo.\nRelevância científica: 70 — Oferece uma formalização matemática e conceitual rigorosa em periódico revisado por pares, conectando inferência probabilística a processos cognitivos.\nGrau de novidade: 68 — Traz uma nova forma de unificar seleção perceptiva, remapeamento e recombinação em uma única construção hierárquica.\nPotencial de impacto: 58 — Trata-se de uma proposta teórica inicial cujas simulações servem apenas para demonstrar implicações de hipóteses, sem aplicações práticas ou validações empíricas diretas no momento.\nQualidade das evidências: 65 — Estudo publicado em periódico revisado por pares, mas com limitação explícita de que os testes mostram apenas o que as premissas implicam, sem provar sua veracidade factual.",
+      "2689": "REJEITAR (70.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do excelente rigor metodológico do ensaio clínico, o estudo trata de uma aplicação bastante específica da terapia cognitivo-comportamental digital em um procedimento cirúrgico pediátrico específico. Como os ganhos observados foram pequenos e não houve redução direta na gravidade da dor, a pesquisa não atinge o limiar de surpresa e curiosidade exigido pelo perfil editorial da UFABC Science.\nTriagem: curiosidade 83 (Ensaio clínico que demonstra como intervenções psicológicas digitais ajudam no controle da dor pós-cirúrgica em adolescentes.).\nPotencial de curiosidade: 58 — Embora o uso de aplicativos para gerenciar a dor pós-cirúrgica em jovens seja um tema prático, a descoberta traz resultados modestos e muito específicos, com pouca capacidade de gerar espanto no público geral.\nRelevância científica: 85 — Trata-se de um ensaio clínico randomizado fatorial bem delineado, multicêntrico (34 hospitais) e publicado em periódico especializado de alto impacto (Pain).\nGrau de novidade: 68 — Avalia o impacto de fases pré e pós-operatórias separadas de TCC digital, trazendo dados inéditos sobre o momento ideal da intervenção, embora o conceito de TCC para dor já seja amplamente conhecido.\nPotencial de impacto: 62 — Oferece uma alternativa escalável e de baixo custo via aplicativo para adolescentes em recuperação cirúrgica, mas os ganhos clínicos medidos foram pequenos.\nQualidade das evidências: 90 — Estudo clínico robusto, revisado por pares, com amostra expressiva de 430 pacientes e reporte claro de desfechos e limitações.",
+      "2693": "REJEITAR (56.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: O estudo é tecnicamente bem conduzido e oferece dados clínicos relevantes ao demonstrar a ineficácia da termoterapia caseira na função vascular de mulheres hipertensas após a menopausa. No entanto, por se tratar de um resultado negativo altamente específico e de alcance limitado, não apresenta o potencial de curiosidade exigido pela linha editorial da UFABC Science. Portanto, a matéria não deve ser produzida.\nTriagem: curiosidade 82 (Mapeia uma alternativa simples e surpreendente: uso de terapia de calor caseira para tratar hipertensão em mulheres pós-menopausa.).\nPotencial de curiosidade: 45 — O resultado nulo sobre o uso de banhos quentes caseiros para hipertensão tem baixo apelo de curiosidade para o leitor leigo.\nRelevância científica: 75 — Estudo clínico controlado por procedimento sham, publicado em periódico revisado por pares com rigor nas medições vasculares.\nGrau de novidade: 50 — Testa uma intervenção conhecida para um grupo específico, resultando em ausência de efeito significativo em relação ao controle.\nPotencial de impacto: 40 — Informa sobre as limitações de tratamentos térmicos adjuvantes, prevenindo expectativas incorretas, mas sem gerar nova tecnologia ou tratamento.\nQualidade das evidências: 85 — Ensaio clínico randomizado e controlado por sham, publicado em periódico consolidado e revisado por pares.",
+      "2723": "REJEITAR (63.9)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: não apresenta novidade relevante.\nIA: A publicação consiste em uma revisão narrativa na revista Neurology que sintetiza estudos existentes sobre o uso de terapias baseadas em GLP-1 para hipertensão intracraniana idiopática. Por ser um trabalho de compilação sem apresentação de descobertas primárias inéditas, seu grau de novidade é limitado. Além disso, o foco em detalhes de manejo terapêutico específico torna o conteúdo mais voltado para a prática médica especializada do que para a divulgação científica ampla da UFABC Science.\nTriagem: curiosidade 84 (Explora o reposicionamento surpreendente de medicamentos populares para diabetes/emagrecimento no tratamento da pressão intracraniana.).\nPotencial de curiosidade: 62 — O reposicionamento de medicamentos populares para emagrecimento no tratamento de uma condição neurológica desperta certo interesse, mas o apelo para o público geral é moderado.\nRelevância científica: 72 — Publicado na revista Neurology, o trabalho compila e analisa rigorosamente evidências mecanísticas e clínicas sobre uma opção terapêutica relevante para a hipertensão intracraniana idiopática.\nGrau de novidade: 50 — Trata-se de uma revisão narrativa que sintetiza ensaios clínicos e estudos observacionais já realizados, sem apresentar novos dados primários ou descobertas inéditas.\nPotencial de impacto: 65 — Pode orientar diretrizes clínicas de tratamento adjunto e fundamentar futuros ensaios clínicos randomizados, mas o impacto direto depende de confirmações posteriores.\nQualidade das evidências: 75 — Artigo de revisão publicado em periódico revisado por pares, que detalha com transparência as limitações dos estudos analisados (como amostras pequenas, desenho aberto e seguimento curto).",
+      "2735": "REJEITAR (71.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar do rigor metodológico e da publicação em periódico de alto nível (PNAS), a pesquisa consiste em uma modelagem matemática abstrata da teoria dos jogos. Falta-lhe o apelo amplo de curiosidade e a acessibilidade imediata necessários para o público da UFABC Science. Por ser extremamente específica e técnica, recomenda-se a não publicação.\nTriagem: curiosidade 84 (Revela como a cooperação e a tolerância a falhas evoluem e se mantêm estrategicamente em redes de interação.).\nPotencial de curiosidade: 55 — Embora a evolução da cooperação seja um tema interessante, o trabalho é altamente formal e abstrato, exigindo familiaridade com teoria dos jogos para ser plenamente apreciado.\nRelevância científica: 85 — Estudo teórico rigoroso publicado no PNAS que avança a compreensão dos mecanismos de reciprocidade direta e estabilidade evolutiva em populações estruturadas.\nGrau de novidade: 80 — Introduz uma nova classe de estratégias de memória um (CSDT) que amplia as condições teóricas sob as quais a cooperação resiste à exploração.\nPotencial de impacto: 60 — Contribui fundamentalmente para a biologia teórica e ciências sociais computacionais, mas possui impacto prático direto limitado de imediato.\nQualidade das evidências: 90 — Artigo revisado por pares publicado em periódico de prestígio (PNAS), respaldado por demonstrações analíticas e teóricas.",
+      "2782": "REJEITAR (66.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta avanço técnico relevante e inédito para o desenvolvimento de hardware de computação quântica, contudo é altamente específica e técnica para o público amplo da UFABC Science. Além disso, o trabalho é um preprint que ainda não foi revisado por pares. Por esses motivos, não é recomendada a publicação de uma matéria.\nTriagem: curiosidade 80 (Demonstra como a radiação gama de fundo afeta o funcionamento de dispositivos de computação quântica baseados em semicondutores.).\nPotencial de curiosidade: 55 — O assunto é muito técnico e focado em detalhes de operação de sensores de carga, despertando pouco interesse direto em um público não especializado.\nRelevância científica: 75 — Investigação experimental e computacional bem fundamentada sobre a dinâmica de cargas induzidas por radiação em dispositivos semicondutores quânticos.\nGrau de novidade: 78 — Primeiro estudo focado nos efeitos de radiação ionizante especificamente para qubits de spin baseados em pontos quânticos de semicondutores.\nPotencial de impacto: 70 — Estabelece bases importantes para o projeto e blindagem de futuros processadores quânticos baseados em silício.\nQualidade das evidências: 55 — Estudo publicado como preprint no arXiv, sem ter passado ainda por revisão por pares.",
+      "2846": "PUBLICAR (82.3)\nNota 82: publicar.\nIA: A pesquisa merece publicação pelo alto apelo ao público e pelo potencial de transformar a criação de medicamentos biológicos através da inteligência artificial. O uso de IA para desenhar anticorpos capazes de diferenciar mutações sutis em alvos de câncer atende perfeitamente ao critério de curiosidade e inovação da UFABC Science. Como o trabalho está em formato de preprint, é obrigatório informar ao leitor que os resultados ainda não passaram por revisão por pares.\nTriagem: curiosidade 84 (Apresenta um modelo de IA avançado capaz de projetar anticorpos terapêuticos diretamente a partir da sequência de aminoácidos.).\nPotencial de curiosidade: 85 — A capacidade de uma IA projetar anticorpos sob medida capazes de reconhecer células cancerígenas por uma diferença de um único aminoácido é surpreendente e instigante.\nRelevância científica: 82 — Apresenta avanços computacionais consistentes e taxa de sucesso relatada em alvos terapêuticos notoriamente difíceis na biologia estrutural.\nGrau de novidade: 88 — Propõe uma abordagem zero-shot inovadora para o desenho direto de anticorpos funcionais e formatos bi-específicos sem necessidade de otimização adicional.\nPotencial de impacto: 85 — Possui alto potencial para acelerar o desenvolvimento de novos medicamentos biológicos, imunoterapias para câncer e tratamentos de precisão.\nQualidade das evidências: 60 — Os dados foram publicados como preprint no servidor arXiv, o que significa que o trabalho ainda não passou pelo processo de revisão por pares.",
+      "2876": "PUBLICAR (83.3)\nNota 83: publicar.\nIA: A pesquisa merece publicação na UFABC Science por combinar elevado rigor científico com um forte fator de curiosidade sobre o ambiente marciano. A análise de dez espaçonaves revelou um fenômeno contraintuitivo sobre como tempestades solares afetam as comunicações por rádio e a superfície do planeta vermelho. Além disso, traz implicações diretas e fascinantes para o futuro da exploração humana em Marte.\nTriagem: curiosidade 82 (Fenômeno surpreendente em Marte onde partículas solares criaram auroras com interferência de rádio inesperadamente mínima.).\nPotencial de curiosidade: 82 — Desperta grande interesse ao revelar o comportamento contraintuitivo de uma tempestade solar em Marte que gerou auroras sem bloquear ondas de rádio.\nRelevância científica: 88 — Estudo abrangente em periódico de alto impacto, combinando dados coordenados de dez naves espaciais e modelagem numérica ionosférica.\nGrau de novidade: 80 — Contraria expectativas baseadas em eventos anteriores e revela mecanismos distintos para a geração de auroras e absorção de sinais de rádio.\nPotencial de impacto: 78 — Oferece subsídios cruciais para a previsão do clima espacial marciano e o planejamento de futuras missões robóticas e humanas na superfície.\nQualidade das evidências: 90 — Trabalho publicado em periódico revisado por pares (The Astrophysical Journal) com dados observacionais diretos de múltiplas sondas.",
+      "2902": "REJEITAR (69.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: O estudo apresenta excelente rigor científico e dados inéditos obtidos pelo James Webb para mapear o meio interestelar e identificar gelo de monóxido de carbono na direção do aglomerado Westerlund 1. Contudo, o resultado é extremamente específico e técnico, voltado para a calibração de parâmetros astrofísicos locais (como extinção A_V, massa da nuvem e gradiente de poeira). Por não apresentar uma descoberta surpreendente ou de alcance geral para o público leigo, a pesquisa não cumpre os critérios de curiosidade e impacto amplo da UFABC Science.\nTriagem: curiosidade 81 (Utiliza o Telescópio James Webb para identificar evidências de gelo de monóxido de carbono no espaço profundo.).\nPotencial de curiosidade: 58 — Embora envolva o telescópio James Webb e a detecção de gelo no espaço, o foco da pesquisa é um mapeamento técnico de extinção luminosa em um aglomerado específico, o que desperta pouco apelo no leitor não especialista.\nRelevância científica: 82 — O estudo foi publicado em periódico revisado por pares e utiliza dados inéditos de alta resolução espacial do JWST para restringir parâmetros fundamentais de um importante aglomerado supermassivo da Via Láctea.\nGrau de novidade: 70 — Apresenta a primeira reconstrução 3D de alta resolução do meio interestelar na linha de visão de Westerlund 1 com a detecção de feições de absorção de gelo de CO.\nPotencial de impacto: 55 — Contribui para a compreensão do aglomerado Westerlund 1 e do meio interestelar local, mas seu impacto é restrito ao campo da astrofísica observacional estelar.\nQualidade das evidências: 90 — Dados de alta precisão obtidos por instrumentos do JWST (NIRCam e MIRI) em artigo revisado por pares na Astronomy & Astrophysics."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 9,
+    "contents_generated": 0,
+    "verification_passed": 0,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2665,
+      "informacao_insuficiente": 77,
+      "ja_aprovado": 24,
+      "rejeitado_pela_curadoria": 151,
+      "sem_alteracoes": 24,
+      "bloqueado_por_verificacao": 8,
+      "abaixo_do_corte_editorial": 1
+    },
+    "markdown_files": []
+  },
+  "errors": [
+    "artigo 2651: Provedor indisponível: HTTP 429",
+    "artigo 2606: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2907: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2755: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2730: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2724: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2876: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2846: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1847: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2034: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1244: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 514: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2214: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1510: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 290: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

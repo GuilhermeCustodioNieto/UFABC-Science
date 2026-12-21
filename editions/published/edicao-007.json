@@ -1,0 +1,65 @@
+{
+  "schema": "ufabc-science/edition-publication@1",
+  "edition_number": 7,
+  "slug": "edicao-007",
+  "title": "UFABC Science — Edição 007",
+  "week": "2026-W52",
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "published_at": "2026-12-21T20:12:17.846187+00:00",
+  "published_by": "Publicação automática",
+  "introduction": "Nesta edição, reunimos 5 pesquisas recentes em Astronomia e Universo, Medicina e Biotecnologia e Intersecções Científicas.\n\nOs resumos foram escritos por inteligência artificial a partir dos dados públicos de cada estudo e só entraram na edição depois de passar por todas as checagens automáticas de fidelidade (números, autores, DOI, link e identificação de preprints). **Não houve revisão humana.** Consulte sempre a pesquisa original pelo link em cada texto.",
+  "introduction_reviewer": "Publicação automática",
+  "items": [
+    {
+      "position": 1,
+      "article_id": 2210,
+      "editorial_section": "astronomia-e-universo",
+      "review_id": 80,
+      "content_hash": "7ff8387193f8896515753e354aaf4089b2268213bc56ca1090d05dfa4bb54726",
+      "reviewer": "Publicação automática",
+      "doi": "10.1051/0004-6361/202663679",
+      "title": "Gaia Data Release 4. Content and properties"
+    },
+    {
+      "position": 2,
+      "article_id": 2122,
+      "editorial_section": "astronomia-e-universo",
+      "review_id": 74,
+      "content_hash": "4f76f652a13f817407d7ffe6bed2097b6fc2c74d4331ee16032284b08e48da96",
+      "reviewer": "Publicação automática",
+      "doi": "10.3847/1538-4357/aeb49f",
+      "title": "Assessing Planetary Stability and Long-term Habitability in Nearby Stellar Binaries: 70 Oph, 36 Oph, γ Leo"
+    },
+    {
+      "position": 3,
+      "article_id": 1940,
+      "editorial_section": "medicina-e-biotecnologia",
+      "review_id": 79,
+      "content_hash": "186de608a842eb01ac89ed71f7354493e7d29a5ae1c04fce8b343236e6dc5115",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2613002123",
+      "title": "Spatial dissection of the extracellular matrix identifies DCN and TNXB as conserved organizers of tumor immune-permissive niches."
+    },
+    {
+      "position": 4,
+      "article_id": 2342,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 72,
+      "content_hash": "3214e475c142d8030b43fcc02ac2db769d6d20b708face6c4a72f5e2bae569e7",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2626088123",
+      "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer's disease mouse model."
+    },
+    {
+      "position": 5,
+      "article_id": 2347,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 73,
+      "content_hash": "3a21fb6e5ba3a8317ff5b3d477c7b7e1a278fd6811b22851dfb562070e524b2a",
+      "reviewer": "Publicação automática",
+      "doi": "10.1073/pnas.2618942123",
+      "title": "Digital literacy alters engagement with emotionally manipulative political content on social media."
+    }
+  ]
+}

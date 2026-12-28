@@ -1,0 +1,154 @@
+{
+  "run_id": "04420fe3757a",
+  "status": "partial_success",
+  "started_at": "2026-12-28T21:16:17+00:00",
+  "duration_seconds": 1513.72,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "collect",
+      "enrich",
+      "classify",
+      "score",
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "collection_window": [
+      "2026-12-21",
+      "2026-12-28"
+    ],
+    "articles_found": 388,
+    "articles_new": 381,
+    "articles_duplicate": 7,
+    "possible_duplicates": 5,
+    "collection_errors": 0,
+    "failed_sources": [],
+    "per_source": [
+      {
+        "source": "openalex",
+        "collected": 100,
+        "inserted": 98,
+        "updated": 1,
+        "ignored": 1,
+        "flagged_duplicates": 5,
+        "invalid": 0,
+        "requests": 8,
+        "errors": []
+      },
+      {
+        "source": "pubmed",
+        "collected": 94,
+        "inserted": 94,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 6,
+        "errors": []
+      },
+      {
+        "source": "arxiv",
+        "collected": 100,
+        "inserted": 100,
+        "updated": 0,
+        "ignored": 0,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      },
+      {
+        "source": "crossref",
+        "collected": 94,
+        "inserted": 89,
+        "updated": 1,
+        "ignored": 4,
+        "flagged_duplicates": 0,
+        "invalid": 0,
+        "requests": 5,
+        "errors": []
+      }
+    ],
+    "crossref_checked": 50,
+    "crossref_confirmed": 0,
+    "articles_classified": 347,
+    "articles_without_category": 356,
+    "classification_uncertain": 60,
+    "articles_scored": 381,
+    "curation_backlog": 1,
+    "curation_triaged": 100,
+    "curated": 15,
+    "curation_decisions": {
+      "priority": 3,
+      "reject": 8,
+      "publish": 3,
+      "consider": 1
+    },
+    "curation_rejected": 8,
+    "curation_approved": 7,
+    "curation_explanations": {
+      "2991": "REJEITAR (51.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: O trabalho realiza uma análise acadêmica sólida sobre a influência do cinema primitivo na poesia infantil polonesa das décadas de 1920 e 1930. Contudo, o tema é extremamente específico da área de teoria literária e de nicho regional, carecendo de um apelo mais amplo de curiosidade ou impacto científico transversal. Portanto, não preenche os critérios editoriais da UFABC Science para se transformar em matéria.\nTriagem: curiosidade 72 (Examina como o cinema mudo de Méliès e a ficção científica incipiente influenciaram a poesia infantil polonesa sobre viagens à Lua.).\nPotencial de curiosidade: 45 — A análise sobre como a poesia infantil polonesa retratava viagens espaciais no período entre guerras é um nicho acadêmico de interesse restrito ao público geral.\nRelevância científica: 60 — Trata-se de uma análise literária e histórica acadêmica válida e publicada em periódico revisado por pares, mas limitada ao âmbito da teoria literária.\nGrau de novidade: 50 — Oferece uma leitura textual específica de duas obras poéticas sob a ótica do cinema de Méliès, sem propor metodologias ou abordagens teóricas disruptivas.\nPotencial de impacto: 30 — O alcance do estudo é restrito aos estudos literários e da história da cultura polonesa, sem potencial de transformação tecnológica ou social ampla.\nQualidade das evidências: 80 — Publicação em periódico acadêmico com revisão por pares verificada.",
+      "3050": "REJEITAR (57.5)\nRejeitado: não apresenta novidade relevante.\nIA: A pesquisa não deve ser selecionada para publicação como matéria principal porque consiste em um artigo de revisão panorâmica sem a apresentação de descobertas inéditas ou dados empíricos novos. Apesar de o tema da astrobiologia em luas geladas ser fascinante, a ausência de um resultado novo específico não atende aos critérios de novidade da publicação.\nTriagem: curiosidade 88 (Análise fascinante da diversidade química e do potencial de habitabilidade nos oceanos ocultos de lavas/lunes de gelo.).\nPotencial de curiosidade: 65 — O tema de oceanos subterrâneos e potencial de vida em luas geladas como Encelado e Europa desperta o interesse do público geral, mas a abordagem é panorâmica.\nRelevância científica: 60 — Trata-se de uma revisão em periódico revisado por pares sobre a química planetária, consolidando conceitos existentes sem apresentar novos dados primários.\nGrau de novidade: 40 — A publicação não traz um método inédito ou uma descoberta recente pontual, focando na compilação do conhecimento sobre o Sistema Solar.\nPotencial de impacto: 50 — Contribui para a contextualização de futuras missões espaciais a Titã e Europa, porém possui impacto limitado por não gerar novas tecnologias ou achados diretos.\nQualidade das evidências: 75 — Publicação revisada por pares. Limitações metodológicas específicas do estudo não foram informadas nos dados fornecidos.",
+      "3065": "REJEITAR (52.8)\nRejeitado: específico demais e sem implicações interessantes.\nIA: O estudo avaliou o efeito da N-acetilcisteína (2,4 g/dia) em apenas 12 indivíduos e não observou qualquer efeito significativo do tratamento ou alterações em espectroscopia por ressonância magnética. O trabalho apresenta limitações Amostrais importantes explicitadas pelos próprios autores e resultados inconclusivos em relação ao tratamento testado. Portanto, não atende aos critérios do padrão editorial da UFABC Science para publicação.\nTriagem: curiosidade 72 (Investigação experimental de mecanismos glutamatérgicos para mitigar o consumo combinado de opióides e estimulantes.).\nPotencial de curiosidade: 50 — O tema de dependência química cruzada tem relevância social, mas os achados principais foram nulos em relação ao tratamento testado e possuem apelo limitado para o público geral.\nRelevância científica: 58 — A pesquisa busca compreender mecanismos farmacológicos e comportamentais do uso combinado de drogas em ambiente controlado, mas traz resultados limitados.\nGrau de novidade: 55 — Explora a relação de preço hipotético de estimulantes durante abstinência de opioides, mas a intervenção com N-acetilcisteína não produziu alterações observáveis.\nPotencial de impacto: 45 — O potencial de impacto clínico é baixo devido à ausência de efeito da intervenção e às restrições do modelo de laboratório humano com escolhas hipotéticas.\nQualidade das evidências: 55 — O estudo foi publicado em periódico revisado por pares, mas apresenta limitação severa de amostragem, contando com apenas 12 participantes (6 por grupo).",
+      "3075": "PUBLICAR (81.8)\nNota 82: publicar.\nIA: A pesquisa apresenta uma mudança de paradigma relevante no uso da inteligência artificial, utilizando a tecnologia para aprimorar o aprendizado e a percepção visual de médicos em formação. O estudo possui rigor metodológico, sendo um ensaio controlado prospectivo publicado no NEJM AI com resultados mensuráveis de retenção e velocidade. Trata-se de um excelente candidato para publicação por unir IA, neurociência do aprendizado e medicina de forma altamente inovadora.\nTriagem: curiosidade 85 (Demonstra um conceito surpreendente ao inverter a lógica comum: usar modelos de IA visual para treinar o aprendizado de médicos humanos em vez de apenas substituí-los.).\nPotencial de curiosidade: 78 — A ideia de usar redes neurais artificiais para treinar a percepção visual do cérebro humano, em vez de apenas automatizar diagnósticos, inverter o uso comum da IA e atrai a curiosidade.\nRelevância científica: 85 — Estudo prospectivo e controlado realizado com 121 residentes de patologia e 446 participantes em estudo de ablação, publicado no NEJM AI.\nGrau de novidade: 82 — Trata-se da primeira demonstração de aprendizagem perceptual guiada por IA em um ambiente educacional aplicado à patologia.\nPotencial de impacto: 80 — Possui alto potencial de escala para otimizar a formação de especialistas em radiologia, dermatologia e outras áreas médicas intensivas em análise visual.\nQualidade das evidências: 88 — Estudo controlado prospectivo, com revisão por pares verificada no NEJM AI e delimitação clara dos efeitos em diferentes intervalos de tempo e tecidos.",
+      "3077": "PRIORIDADE MÁXIMA (88.3)\nNota 88: prioridade máxima.\nIA: A pesquisa merece publicação na UFABC Science por apresentar evidências de alto rigor de um ensaio clínico sobre um tema de grande apelo humano e relevância médica. A constatação de que uma única dose de cetamina reduz de 11,7% para 4,0% o risco de novas tentativas de suicídio em 30 dias combina fascínio biológico com um potencial de impacto clínico real, sem cair em especulações.\nTriagem: curiosidade 88 (Ensaio clínico sobre o uso de dose única de cetamina endovenosa para rápida redução de risco de suicídio após alta hospitalar.).\nPotencial de curiosidade: 88 — O uso de uma substância de ação rápida como a cetamina para prevenir novas tentativas de suicídio no período crítico pós-internação desperta grande curiosidade no público geral sobre novos mecanismos de intervenção em saúde mental.\nRelevância científica: 92 — Estudo conduzido como ensaio clínico randomizado com 200 pacientes e avaliadores cegos, publicado no NEJM Evidence, fornecendo dados sólidos e clinicamente relevantes para a psiquiatria.\nGrau de novidade: 82 — Avalia o efeito protetor contínuo em 30 dias de uma única infusão de cetamina administrada na unidade médica antes dos cuidados psiquiátricos usuais em pacientes pós-tentativa grave.\nPotencial de impacto: 90 — Pode transformar protocolos de emergência e cuidados hospitalares pré-alta, reduzindo de forma drástica a taxa de re-tentativas de suicídio em um período de altíssimo risco.\nQualidade das evidências: 90 — Ensaio clínico randomizado com bom rigor metodológico e grupo de controle, apontando claramente métricas primárias, secundárias e limitações nos resultados no Dia 1.",
+      "3085": "REJEITAR (74.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta excelência técnica e avanço relevante no campo da imunologia e desenvolvimento de adjuvantes vacinais, publicada na PNAS. No entanto, por se tratar de um estudo pré-clínico de farmacologia e biologia molecular altamente específico, falta-lhe o apelo de curiosidade necessário para o leitor leigo da UFABC Science. Por esses motivos, a matéria não é recomendada para publicação.\nTriagem: curiosidade 75 (Apresenta uma nova estratégia de agonista STING focado no domínio transmembrana para potencializar vacinas sem matar células imunes.).\nPotencial de curiosidade: 58 — Embora o desenvolvimento de novas vacinas seja um tema importante, os detalhes da molécula agonista e da via de sinalização imunológica são bastante técnicos e de difícil apelo direto para um público leigo.\nRelevância científica: 85 — Trabalho publicado na PNAS com revisão por pares, apresentando dados sólidos em nível molecular, celular e em modelos animais sobre o domínio transmembrana da proteína STING.\nGrau de novidade: 78 — Apresenta a molécula C92 com maior afinidade de ligação que o composto anterior C53, além de evidenciar a promoção de imunidade treinada como nova estratégia adjuvante.\nPotencial de impacto: 78 — Possui potencial para melhorar a formulação de adjuvantes em vacinas contra viroses respiratórias, ampliando a imunidade sistêmica e mucosal no futuro.\nQualidade das evidências: 85 — Pesquisa publicada em periódico de alto impacto e com revisão por pares confirmada, fundamentada em experimentos in vitro e in vivo.",
+      "3099": "REJEITAR (69.3)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Embora o estudo apresente rigor científico e elucide vias mecanicistas relevantes na relação entre rapamicina e Alzheimer, trata-se de um resultado incremental em modelos de ratos. A exploração de rapamicina em neurodegeneração é um tópico bastante consolidado, não trazendo o grau de surpresa ou ineditismo necessário para o perfil editorial da UFABC Science. Recomendamos não publicar como matéria principal.\nTriagem: curiosidade 82 (Descoberta de que a rapamicina restaura funções cognitivas e sinápticas através de uma via de sinalização em modelo de Alzheimer.).\nPotencial de curiosidade: 68 — O potencial de reaproveitamento da rapamicina em neurodegeneração atrai o interesse geral, mas o tema de mTOR e Alzheimer em roedores já é amplamente explorado.\nRelevância científica: 75 — Estudo experimental bem delineado com testes comportamentais, medições bioquímicas e eletrofisiológicas, além de validação mecanicista via antagonista ANA12.\nGrau de novidade: 62 — A relação entre rapamicina, mTOR e Alzheimer é conhecida; a novidade reside no detalhamento mecanicista específico da sinalização BDNF-TrkB neste modelo de rato.\nPotencial de impacto: 65 — Contribui para a compreensão dos alvos terapêuticos do Alzheimer, mas seus achados estão restritos ao modelo animal e distantes de uma aplicação clínica direta.\nQualidade das evidências: 80 — Trabalho publicado em periódico revisado por pares com rigor experimental, mas limitado por ser realizado exclusivamente em modelo animal pré-clínico.",
+      "3101": "PRIORIDADE MÁXIMA (87.1)\nNota 87: prioridade máxima.\nIA: A pesquisa merece ser publicada por combinar um mistério histórico fascinante — o selamento de um acervo com dezenas de milhares de manuscritos na Rota da Seda — com métodos físicos e estatísticos rigorosos. O trabalho foi publicado na PNAS e traz uma resposta definitiva a um debate de mais de cem anos. É um exemplo perfeito de como ciências exatas e arqueologia se conectam para responder a grandes perguntas do passado humano.\nTriagem: curiosidade 86 (Modelagem por radiocarbono que resolve um enigma histórico de um século sobre o fechamento da Caverna Biblioteca de Dunhuang.).\nPotencial de curiosidade: 85 — A história de uma caverna secreta na Rota da Seda contendo mais de 60 mil manuscritos e obras de arte, cujo mistério de fechamento durava mais de um século, desperta enorme fascínio no público geral.\nRelevância científica: 90 — Estudo publicado na PNAS que resolve uma controvérsia centenária nos estudos budistas e da história da Eurásia medieval utilizando rigorosa metodologia científica.\nGrau de novidade: 88 — Apresenta a primeira evidência cronológica direta do ato físico de selamento do local a partir da análise do gesso de vedação integrando estratigrafia e modelagem bayesiana.\nPotencial de impacto: 82 — Reorienta e reconfigura as teorias históricas sobre o papel das redes institucionais budistas do século XI na Ásia Central, descartando cenários de invasão previamente aceitos.\nQualidade das evidências: 92 — Artigo revisado por pares em periódico de alto impacto (PNAS), com dados de probabilidade estatística bem definidos (95,4%) e rigor metodológico na amostragem.",
+      "3111": "PUBLICAR (82.0)\nNota 82: publicar.\nIA: O artigo revela uma conexão inesperada e mecanisticamente bem fundamentada entre sensores metabólicos celulares e comportamentos do tipo ansiedade. Por ser um trabalho de alto rigor metodológico publicado na PNAS e com grande potencial de despertar curiosidade sobre como a biologia celular afeta as emoções, a matéria é recomendada para publicação na UFABC Science.\nTriagem: curiosidade 85 (Descoberta de via molecular em lisossomos que liga sensores de nutrientes ao controle direto do comportamento de ansiedade.).\nPotencial de curiosidade: 78 — A relação direta entre um sensor intracelular de nutrientes no lisossomo e o comportamento emocional de ansiedade atiça a curiosidade do público.\nRelevância científica: 88 — Pesquisa publicada na PNAS que combina genética, imagiologia de cálcio neuronal, testes comportamentais, farmacologia e dados transcriptômicos humanos.\nGrau de novidade: 82 — Revela de forma inédita que a função regulatória da via mTORC1 pelo Slc38a9, e não o transporte de aminoácidos em si, é crucial para a homeostase de neurotransmissores e modulação comportamental.\nPotencial de impacto: 78 — Oferece novas perspectivas moleculares para compreender a neurobiologia dos transtornos de ansiedade e explorar potenciais alvos terapêuticos metabólicos.\nQualidade das evidências: 85 — Artigo revisado por pares em periódico de prestígio internacional, com boa amostragem de dados em modelo animal, embora contendo a limitação inerente aos modelos de peixe-zebra para translação clínica direta.",
+      "3112": "PRIORIDADE MÁXIMA (86.7)\nNota 87: prioridade máxima.\nIA: A pesquisa merece publicação na UFABC Science por preencher perfeitamente os critérios de rigor e provocação intelectual. Em vez de focar na substituição do trabalho humano, a descoberta mostra como sistemas de IA podem atuar como extensões cognitivas da memória humana, com resultados superiores aos da interação entre humanos. A qualidade da fonte (PNAS) e a relevância interdisciplinar garantem uma matéria de alto valor para a comunidade acadêmica e leitores curiosos.\nTriagem: curiosidade 90 (Estudo surpreendente demonstrando a capacidade de modelos de IA de prever e modular ativamente a busca de memória na mente humana.).\nPotencial de curiosidade: 88 — A ideia de que uma IA pode antecipar e amplificar a forma como a mente humana navega pela própria memória desperta enorme fascínio no público.\nRelevância científica: 90 — Estudo publicado no PNAS utilizando o paradigma clássico de tarefa de fluência semântica para investigar modelos mentais e interação humano-IA.\nGrau de novidade: 85 — Mostra uma aplicação inédita de LLMs como ferramentas para estender a cognição humana em tarefas abertas de busca semântica, superando duplas humanas.\nPotencial de impacto: 82 — Abre portas para a criação de novos sistemas de ampliação cognitiva e ferramentas colaborativas para exploração conceitual e pensamento criativo.\nQualidade das evidências: 85 — Artigo publicado em periódico de prestígio (PNAS) com revisão por pares confirmada.",
+      "3113": "PUBLICAR (80.5)\nNota 80: publicar.\nIA: A pesquisa merece publicação por apresentar uma explicação mecanicista e quantitativa sobre como a evolução moldou a memória de trabalho em humanos e outros primatas. A descoberta de que o aumento da capacidade de memória precisa anteceder a evolução do controle cognitivo responde a uma questão fundamental sobre a evolução da inteligência. Além disso, o trabalho combina modelagem computacional e dados comportamentais empíricos com rigor editorial comprovado pela PNAS.\nTriagem: curiosidade 85 (Explora teoricamente como as restrições biológicas e evolutivas moldam a diversidade da inteligência e da memória nos animais.).\nPotencial de curiosidade: 76 — A ideia de que a evolução segue uma ordem específica para desenvolver diferentes aspectos da memória desperta a curiosidade sobre como a inteligência humana se diferencia da de outros animais.\nRelevância científica: 85 — Trabalho publicado na PNAS que oferece uma estrutura matemática mecanicista para entender as restrições que moldam a evolução da inteligência.\nGrau de novidade: 82 — Inova ao integrar dinamicamente capacidade de armazenamento e controle de representações mentais em um único modelo evolutivo quantitativo.\nPotencial de impacto: 75 — Permite prever padrões de processamento de informação em diversas linhagens animais e orientar novos experimentos em psicologia comparada.\nQualidade das evidências: 88 — Estudo revisado por pares em periódico de alto impacto, com validação empírica do modelo teórico em dados de humanos e primatas.",
+      "3115": "AVALIAR SE HOUVER ESPAÇO (74.8)\nNota 75: avaliar se houver espaço.\nIA: O estudo traz uma descoberta surpreendente e contraintuitiva que conecta a regulação do sono (melatonina) à saúde gastrointestinal e à microbiota em pacientes com doença inflamatória intestinal. Trata-se de um ensaio clínico duplo-cego e controlado por placebo, o que garante rigor metodológico. Embora o número de participantes (53) seja uma limitação, o resultado é relevante e acessível para o leitor curioso da UFABC Science.\nTriagem: curiosidade 82 (Ensaio clínico indicando que o uso de melatonina melhora o prognóstico na doença inflamatória intestinal.).\nPotencial de curiosidade: 78 — A ideia de usar um hormônio amplamente associado ao sono para tratar inflamações intestinais graves através da microbiota desperta forte curiosidade no público geral.\nRelevância científica: 75 — Estudo clínico randomizado, duplo-cego e controlado por placebo publicado em periódico revisado por pares, apresentando dados clínicos e análise de microbiota.\nGrau de novidade: 73 — Oferece uma abordagem terapêutica adjuvante inovadora para a doença inflamatória intestinal e investiga a modulação bacteriana como mecanismo de ação.\nPotencial de impacto: 70 — Pode abrir caminho para novas intervenções complementares de baixo custo no manejo da doença inflamatória intestinal, embora exija confirmação em amostras maiores.\nQualidade das evidências: 75 — Desenho experimental robusto (RCT duplo-cego), com a limitação de possuir uma amostra pequena de 53 participantes.",
+      "3120": "REJEITAR (67.3)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de ter boa qualidade metodológica e relevância para a área de psicometria computacional, a pesquisa aborda o refinamento metodológico de modelos de avaliação de memória (ACT-R). O tema é extremamente específico e técnico, sem o apelo de curiosidade necessário para uma publicação de divulgação científica ampla na UFABC Science. As limitações do estudo de validação prática não foram detalhadas além do tamanho amostral de N=70.\nTriagem: curiosidade 68 (Propõe um modelo computacional para isolar o efeito do conhecimento prévio em testes e avaliações da memória humana.).\nPotencial de curiosidade: 52 — Ajustar parâmetros matemáticos para filtrar conhecimentos prévios em testes de memória é um tema altamente técnico que desperta pouco interesse no público geral.\nRelevância científica: 78 — Trabalho metodológico consistente com N=70 participantes publicado no periódico revisado por pares Topics in Cognitive Science.\nGrau de novidade: 72 — Introduz uma constante específica por item (BLC) no modelo ACT-R para isolar o viés de familiaridade prévia em testes cognitivos.\nPotencial de impacto: 62 — Relevante para pesquisadores de psicometria e modelagem cognitiva, mas sem grande apelo prático imediato fora desse nicho acadêmico.\nQualidade das evidências: 85 — Estudo revisado por pares com validação cruzada out-of-sample alcançando precisão de 76% a 91% na detecção de itens previamente conhecidos.",
+      "3274": "REJEITAR (62.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta um estudo metodologicamente rigoroso e revisado por pares sobre a massa e a formação de poeira em duas novas vermelhas luminosas específicas (AT2021biy e AT2021blu). No entanto, o trabalho é excessivamente técnico e focado na caracterização de eventos particulares, sem trazer um conceito novo surpreendente ou amplo para leitores não especialistas. Por ser específico demais para o nicho de astrofísica estelar, não preenche os requisitos editoriais para publicação na UFABC Science.\nTriagem: curiosidade 82 (Investiga o fenômeno extremo da fusão de estrelas binárias e a subsequente formação de poeira em novas vermelhas luminosas.).\nPotencial de curiosidade: 52 — A estimativa de parâmetros e massa de poeira para duas novas específicas é um tópico altamente técnico e com baixo apelo de curiosidade geral para leitores não especialistas.\nRelevância científica: 75 — Estudo astrofísico bem fundamentado, publicado em periódico com revisão por pares e que utiliza dados observacionais de telescópios espaciais e modelagem computacional sólida.\nGrau de novidade: 60 — Traz restrições inéditas sobre as massas e envolventes dos progenitores desses dois eventos específicos, mas emprega metodologias já estabelecidas de evolução estelar.\nPotencial de impacto: 48 — Contribui para a compreensão do ciclo de vida de sistemas binários e formação de poeira, mas o alcance é limitado ao nicho de especialistas em transientes astronômicos.\nQualidade das evidências: 85 — Trabalho revisado por pares na Astronomy & Astrophysics, combinando modelos teóricos (MESA) com observações em múltiplos comprimentos de onda.",
+      "3313": "REJEITAR (71.7)\nRejeitado: específico demais e sem implicações interessantes.\nIA: O artigo apresenta um trabalho científico sólido sobre os mecanismos celulares da disfunção da glândula de Meibomius em camundongos. No entanto, o nível de detalhe bioquímico e o caráter pré-clínico tornam a descoberta muito específica para o perfil editorial da UFABC Science, que busca temas com maior apelo de curiosidade geral.\nTriagem: curiosidade 76 (Identificação de ciclo patológico celular e sua reversão via inibição de CD38 em disfunção glandular ocular.).\nPotencial de curiosidade: 60 — Embora o olho seco seja uma condição comum no envelhecimento, o estudo foca em um mecanismo bioquímico intracrino muito específico em modelos animais, com apelo limitado ao público geral.\nRelevância científica: 80 — Trabalho consistente publicado no periódico eLife, elucidando a via biológica CD38/NAD na função glandular.\nGrau de novidade: 75 — Identifica um ciclo de retroalimentação patológica entre inflamação e esteroidogênese intracrina até então não descrito nessa glândula.\nPotencial de impacto: 68 — Oferece um alvo terapêutico potencial para a disfunção da glândula de Meibomius, embora a aplicação clínica ainda seja incerta por estar em fase pré-clínica.\nQualidade das evidências: 85 — Estudo experimental bem delineado com camundongos idosos, revisado por pares em periódico de alto impacto."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 8,
+    "contents_generated": 1,
+    "verification_passed": 1,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2984,
+      "informacao_insuficiente": 81,
+      "ja_aprovado": 26,
+      "rejeitado_pela_curadoria": 200,
+      "sem_alteracoes": 29,
+      "bloqueado_por_verificacao": 11,
+      "abaixo_do_corte_editorial": 1
+    },
+    "markdown_files": [
+      "persist/data/editorial/pending/article-3077.md"
+    ]
+  },
+  "errors": [
+    "artigo 3101: Provedor indisponível: HTTP 429",
+    "artigo 3112: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3111: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3075: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3113: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3115: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2667: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "ufabc-science/edition-publication@1",
+  "edition_number": 8,
+  "slug": "edicao-008",
+  "title": "UFABC Science — Edição 008",
+  "week": "2026-W53",
+  "start_date": "2026-12-28",
+  "end_date": "2027-01-03",
+  "published_at": "2026-12-28T21:41:32.612070+00:00",
+  "published_by": "Publicação automática",
+  "introduction": "Nesta edição, reunimos 3 pesquisas recentes em Intersecções Científicas.\n\nOs resumos foram escritos por inteligência artificial a partir dos dados públicos de cada estudo e só entraram na edição depois de passar por todas as checagens automáticas de fidelidade (números, autores, DOI, link e identificação de preprints). **Não houve revisão humana.** Consulte sempre a pesquisa original pelo link em cada texto.",
+  "introduction_reviewer": "Publicação automática",
+  "items": [
+    {
+      "position": 1,
+      "article_id": 3077,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 91,
+      "content_hash": "e8faab7f18694839562e7528d786d9d500d55f581bbf73e83958a44c709c913c",
+      "reviewer": "Publicação automática",
+      "doi": "10.1056/evidoa2600258",
+      "title": "Single-dose Intravenous Ketamine Following a Medically Serious Suicide Attempt."
+    },
+    {
+      "position": 2,
+      "article_id": 2876,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 89,
+      "content_hash": "df8c5c12c643518d6700b5063e67825762ccc288e6cbef3f91646347cbb2b387",
+      "reviewer": "Publicação automática",
+      "doi": "10.3847/1538-4357/aebbb7",
+      "title": "Disentangling the Fate of Solar Energetic Particles within the Martian System from Space to the Surface during the 2022 February 15 Space Weather Event"
+    },
+    {
+      "position": 3,
+      "article_id": 1244,
+      "editorial_section": "interseccoes-cientificas",
+      "review_id": 82,
+      "content_hash": "daef36fadd13a047d37fd490f5c197b7a4806daaf937c4dd5244f43d20fbaa3e",
+      "reviewer": "Publicação automática",
+      "doi": "10.1128/msystems.00786-26",
+      "title": "Application of IgA-Seq in schizophrenia to identify key gut bacteria that promote abnormal behavior in mice"
+    }
+  ]
+}

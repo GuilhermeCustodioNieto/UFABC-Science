@@ -1,0 +1,80 @@
+{
+  "run_id": "377a3485c93c",
+  "status": "partial_success",
+  "started_at": "2026-12-29T18:30:05+00:00",
+  "duration_seconds": 2454.41,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [],
+    "curation_backlog": 7,
+    "curation_triaged": 100,
+    "curated": 6,
+    "curation_decisions": {
+      "publish": 1,
+      "reject": 5
+    },
+    "curation_rejected": 5,
+    "curation_approved": 1,
+    "curation_explanations": {
+      "1520": "REJEITAR (73.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de a pesquisa ser tecnicamente sólida e trazer avanços reais para a engenharia aeroespacial, a descoberta é excessivamente específica e focada em otimização de algoritmos orbitais. O artigo não possui o apelo de curiosidade e acessibilidade necessários para a linha editorial da UFABC Science.\nTriagem: curiosidade 70 (Utiliza redes neurais artificiais compactas para simular o impacto do arrasto atmosférico e da radiação solar sobre satélites.).\nPotencial de curiosidade: 58 — O tema é focado em otimização matemática e engenharia de navegação orbital, sendo excessivamente técnico para capturar o interesse do público geral não especialista.\nRelevância científica: 82 — A pesquisa apresenta validações rigorosas contra modelos analíticos e simulações com satélites reais (Aqua B e CubeSat 6U), publicadas em periódico revisado por pares.\nGrau de novidade: 78 — Propõe o uso de redes neurais compactas treinadas com dados de traçamento de raios (ray-casting) capazes de superar limitações de sombreamento dos métodos tradicionais de placas N.\nPotencial de impacto: 75 — Permite melhorar a precisão no controle de atitude e navegação de satélites e CubeSats utilizando hardware embarcado de baixo consumo.\nQualidade das evidências: 85 — Estudo publicado em periódico revisado por pares, com metodologia computacional detalhada, métricas claras de erro e transparência sobre limitações em geometrias simétricas.",
+      "1859": "REJEITAR (58.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de apresentar rigor científico e ter sido publicado em um periódico reconhecido na área aeroespacial, a pesquisa é focada em uma simulação técnica altamente específica de engenharia de controle. Além disso, utiliza um modelo simplificado que omite fenômenos físicos fundamentais da combustão real, tornando o tema excessivamente especializado e de baixo apelo para o público geral da UFABC Science.\nTriagem: curiosidade 65 (Desenvolve um modelo computacional para regulagem adaptativa de empuxo em estramjatos supersônicos de combustível sólido.).\nPotencial de curiosidade: 45 — Trata-se de um estudo extremamente focado em engenharia de controle técnico para estatorreatores, sem apelo direto de curiosidade para o público geral.\nRelevância científica: 70 — Estudo computacional publicado em periódico especializado (Journal of Spacecraft and Rockets), apresentando metodologia válida de controle adaptativo.\nGrau de novidade: 60 — Aplica o algoritmo de controle adaptativo de custo retrospectivo a um modelo simplificado de adição de calor para propulsão supersônica.\nPotencial de impacto: 50 — Potencial limitado por ser um modelo computacional substituto simplificado que omite regressão de combustível, mistura e física detalhada de combustão.\nQualidade das evidências: 75 — Artigo revisado por pares em periódico reconhecido, reportando claramente os dados de simulação e as limitações do modelo substituto.",
+      "3068": "REJEITAR (74.0)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta avanço metodológico metodologicamente consistente e revisado por pares ao utilizar teoria da informação para prever combinações de fármacos contra o câncer de pulmão. Contudo, o foco em detalhes proteômicos e modelos pré-clínicos torna a descoberta excessivamente técnica e específica para a linha editorial da UFABC Science, que prioriza temas de amplo apelo e curiosidade geral. Além disso, por se tratar de um estudo preliminar em animais e culturas de células, ainda requer validação clínica.\nTriagem: curiosidade 75 (Uso de assinaturas computacionais personalizadas para orientar terapias contra câncer de pulmão.).\nPotencial de curiosidade: 62 — Embora a medicina de precisão seja um tema importante, o trabalho foca em mecanismos específicos de sinalização proteômica e resistência a drogas, o que pode ser técnico demais para o público leigo.\nRelevância científica: 82 — Estudo revisado por pares com validação consistente em experimentos in vitro, modelos de camundongos humanizados e dados proteômicos de coortes independentes.\nGrau de novidade: 78 — Propõe a utilização de perfis de sinalização funcional específicos do paciente derivados da teoria da informação, em vez de depender unicamente do mapeamento de mutações.\nPotencial de impacto: 75 — Oferece uma estrutura promissora para superar a resistência terapêutica no câncer de pulmão, mas o impacto prático depende de confirmação em ensaios clínicos em humanos.\nQualidade das evidências: 80 — Artigo publicado e revisado por pares em periódico especializado, apresentando múltiplas camadas de testes, embora ainda restrito a fases pré-clínicas.",
+      "3076": "PUBLICAR (83.0)\nNota 83: publicar.\nIA: A pesquisa apresenta uma inovação biotecnológica surpreendente ao usar o fígado como bioreator para entrega de terapia gênica no sistema nervoso central. Por ser um primeiro ensaio em humanos focado na segurança de doses em 10 pacientes, o trabalho possui o ineditismo e o rigor necessários para uma matéria envolvente na UFABC Science.\nTriagem: curiosidade 88 (Abordagem inovadora que usa o fígado como bio-reator para produzir RNA que silencia a doença de Huntington no cérebro.).\nPotencial de curiosidade: 82 — O conceito de transformar o próprio fígado do paciente em um bioreator interno para produzir vesículas que entregam material genético ao cérebro é altamente fascinante e desperta a curiosidade do leitor leigo.\nRelevância científica: 85 — Trata-se do primeiro ensaio em humanos (fase 1) de uma nova tecnologia de silenciamento gênico para a doença de Huntington, publicado em periódico com revisão por pares.\nGrau de novidade: 88 — A estratégia de automontagem in vivo de RNA de interferência através de vesículas extracelulares direcionadas a neurônios representa uma abordagem inédita em testes clínicos.\nPotencial de impacto: 80 — Possui grande potencial transformador para o tratamento de doenças neurodegenerativas genéticas, embora ainda esteja nas fases iniciais de avaliação de segurança.\nQualidade das evidências: 75 — Estudo revisado por pares e conduzido com rigor metodológico de fase 1, mas com limitação de amostra pequena (10 participantes) e foco principal em segurança.",
+      "3082": "REJEITAR (72.9)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta um achado curioso e metodologicamente bem controlado (ensaio clínico duplo-cego e cruzado) sobre o uso de beta-cariofileno para ampliar a duração da apneia estática em 11,72%. No entanto, por ser focado exclusivamente em uma amostra restrita de 14 mergulhadores de elite e possuir mecanismos fisiológicos ainda não totalmente elucidados, o artigo é bastante específico para a fisiologia do esporte.\nTriagem: curiosidade 85 (Descoberta de que um suplemento que ativa receptores canabinoides aumenta o tempo de apneia em mergulhadores.).\nPotencial de curiosidade: 76 — A ideia de tomar um suplemento vegetal que permite segurar a respiração por mais tempo desperta curiosidade direta no público leigo.\nRelevância científica: 72 — O estudo foi publicado em periódico revisado por pares e utilizou um protocolo rigoroso (duplo-cego e cruzado), embora com amostra reduzida.\nGrau de novidade: 75 — Apresenta uma aplicação inédita do ativador de receptores CB2 (beta-cariofileno) no rendimento metabólico e na retenção de fôlego.\nPotencial de impacto: 62 — O impacto prático é restrito à fisiologia do esporte e mergulho livre de elite, sem aplicação clínica geral imediata.\nQualidade das evidências: 78 — Estudo clínico controlado e duplo-cego, revisado por pares; possui como limitação o tamanho pequeno da amostra (14 participantes) e mecanismos biológicos ainda incertos.",
+      "3218": "REJEITAR (64.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de propor uma solução metodológica consistente para o viés de amostragem em genômica de célula única, a pesquisa é um preprint sem revisão por pares. Além disso, o trabalho tem foco puramente técnico e computacional, sendo específico demais para gerar curiosidade ou apelo direto junto aos leitores da UFABC Science. Por esses motivos, o estudo não é recomendado para publicação.\nTriagem: curiosidade 65 (Método promissor para corrigir viés em atlas de células humanas, porém muito técnico e em formato preprint.).\nPotencial de curiosidade: 45 — O tema aborda viés metodológico em análise genômica, um assunto extremamente técnico e abstrato que desperta pouco interesse no público não especializado.\nRelevância científica: 80 — Apresenta uma solução metodológica importante para o problema de viés e falsos positivos no uso de atlasses de células únicas na medicina.\nGrau de novidade: 75 — Propõe o uso inovador de células 'espectadoras' presentes na biópsia como controles negativos endógenos em modelos neurais.\nPotencial de impacto: 70 — Possui potencial para melhorar a precisão de estudos genômicos em doenças como Alzheimer e câncer de pulmão, embora o impacto imediato seja restrito a ferramentas de pesquisa.\nQualidade das evidências: 55 — Trata-se de um preprint disponibilizado no arXiv que ainda não passou por processo de revisão por pares."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 8,
+    "contents_generated": 0,
+    "verification_passed": 0,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2978,
+      "informacao_insuficiente": 81,
+      "ja_aprovado": 27,
+      "rejeitado_pela_curadoria": 205,
+      "sem_alteracoes": 29,
+      "bloqueado_por_verificacao": 11,
+      "abaixo_do_corte_editorial": 1
+    },
+    "markdown_files": []
+  },
+  "errors": [
+    "artigo 3024: Provedor indisponível: HTTP 429",
+    "artigo 338: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2982: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2713: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3002: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 771: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3094: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 1338: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3012: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3101: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3112: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3076: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3111: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3075: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3113: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3115: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2667: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}

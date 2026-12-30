@@ -1,0 +1,81 @@
+{
+  "run_id": "07452257fabd",
+  "status": "partial_success",
+  "started_at": "2026-12-30T23:16:12+00:00",
+  "duration_seconds": 1146.08,
+  "parameters": {
+    "days": 7,
+    "sources": [
+      "openalex",
+      "pubmed",
+      "arxiv",
+      "crossref"
+    ],
+    "max_articles": null,
+    "generation_limit": 10,
+    "steps": [
+      "curate",
+      "generate"
+    ],
+    "trigger": "schedule",
+    "start_date": null,
+    "end_date": null
+  },
+  "stats": {
+    "sources_consulted": [],
+    "curation_backlog": 8,
+    "curation_triaged": 100,
+    "curated": 9,
+    "curation_decisions": {
+      "reject": 9
+    },
+    "curation_rejected": 9,
+    "curation_approved": 0,
+    "curation_explanations": {
+      "569": "REJEITAR (57.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta rigor técnico adequado e foi publicada em um periódico revisado por pares, mas seu foco em marcadores genéticos específicos (MTTP, FOSB e JUN) torna o tema excessivamente especializado. Não há um elemento de forte curiosidade ou impacto amplo que justifique a transformação do artigo em matéria de divulgação científica para o público geral.\nTriagem: curiosidade 55 (Mapeamento de genes associados à lactilação no câncer de tireoide, relevante para a biologia molecular mas de apelo específico.).\nPotencial de curiosidade: 40 — Trata-se de uma análise genética altamente específica sobre biomarcadores e lactilação em um tipo de câncer, de difícil apelo para leitores não especialistas.\nRelevância científica: 70 — O estudo aplica metodologias computacionais e validação em amostras clínicas, contribuindo com novos dados sobre o microambiente tumoral do carcinoma papilar de tireoide.\nGrau de novidade: 60 — Identifica uma assinatura de três genes associados à lactilação para estratificação de risco, representando um avanço incremental na área de oncologia molecular.\nPotencial de impacto: 55 — Fornece pistas preliminares para futuras pesquisas de terapias-alvo e predição de resposta medicamentosa, sem aplicação clínica imediata.\nQualidade das evidências: 75 — Artigo publicado em periódico revisado por pares (Scientific Reports) combinando análise computacional, dados de célula única e validação em amostras clínicas.",
+      "924": "REJEITAR (62.5)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa apresenta dados quantitativos relevantes para a gestão ambiental da suinocultura, mas possui um caráter estritamente técnico e setorial. Por ser um estudo de nicho da área agroveterinária e sem um fator de encantamento ou surpresa para o público geral, não atende aos critérios editoriais da UFABC Science.\nTriagem: curiosidade 60 (Avalia a pegada ecológica e as emissões de gases de efeito estufa na suinocultura intensiva.).\nPotencial de curiosidade: 48 — Trata-se de uma contabilidade ambiental e zootécnica muito específica, com baixo apelo de curiosidade ou elemento de surpresa para o leitor não especializado.\nRelevância científica: 72 — Trabalho consistente que utiliza dados primários de produção comercial em grande escala para mapear insumos e exigências metabólicas por fase de crescimento.\nGrau de novidade: 62 — A principal inovação é a resolução por etapas de crescimento em vez da média do ciclo completo, aplicando uma abordagem incremental ao manejo existente.\nPotencial de impacto: 65 — Pode auxiliar no direcionamento de estratégias de nutrição de precisão e políticas de sustentabilidade para a suinocultura intensiva.\nQualidade das evidências: 80 — Publicação em periódico revisado por pares baseada em dados primários de sistemas comerciais de produção.",
+      "1201": "REJEITAR (56.2)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: resultado trivial ou esperado.\nIA: Apesar de ser um estudo clínico bem conduzido e publicado em periódico revisado por pares, o resultado de que intervenções cognitivo-comportamentais reduzem a depressão pós-cirúrgica é amplamente esperado pela literatura. A pesquisa apresenta caráter incremental e extremamente específico, carecendo da novidade conceitual e do fator de curiosidade exigidos pela linha editorial da UFABC Science.\nTriagem: curiosidade 55 (Avaliação de intervenção comportamental para sintomas depressivos após cirurgia de câncer de colo do útero.).\nPotencial de curiosidade: 45 — O achado de que a terapia cognitivo-comportamental reduz a depressão é esperado e não desperta grande surpresa ou fascínio em um público amplo.\nRelevância científica: 70 — Trabalho clínico relevante com uso de pareamento por escore de propensão para avaliar uma intervenção de enfermagem em oncologia.\nGrau de novidade: 45 — Trata-se de uma aplicação incremental de metodologias terapêuticas já amplamente conhecidas a um grupo específico de pacientes.\nPotencial de impacto: 60 — Pode auxiliar no aprimoramento de protocolos de cuidados pós-operatórios e suporte psicológico em oncologia.\nQualidade das evidências: 72 — Estudo publicado em periódico revisado por pares com pareamento estatístico adequado, embora limitado pelo caráter retrospectivo.",
+      "1563": "REJEITAR (54.5)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: não apresenta novidade relevante.\nIA: A pesquisa analisa a relação de custo-efetividade de modelos de atendimento odontológico de intervenção mínima em comparação ao método tradicional. Embora relevante para a gestão de saúde pública, trata-se de uma revisão de literatura focada em métricas econômicas e clínicas específicas da área. Por ser um trabalho técnico sem alto potencial de curiosidade ou novidade transformadora para o leigo, não atende aos critérios de publicação da UFABC Science.\nTriagem: curiosidade 55 (Avaliação de custo-efetividade da odontologia de mínima intervenção frente ao tratamento cirúrgico tradicional.).\nPotencial de curiosidade: 40 — O tema aborda gestão de saúde bucal e análise de custo-efetividade, um assunto técnico que desperta pouco apelo ou surpresa no público geral.\nRelevância científica: 70 — O estudo sintetiza ensaios clínicos randomizados e modelos econômicos publicados, oferecendo suporte teórico para sistemas de saúde.\nGrau de novidade: 45 — Trata-se de uma síntese de evidências e ensaios já existentes sobre odontologia de intervenção mínima, sem apresentar uma nova descoberta primária.\nPotencial de impacto: 60 — Possui potencial para orientar políticas públicas de saúde e alocação de recursos em atendimento odontológico primário.\nQualidade das evidências: 70 — Artigo publicado em periódico revisado por pares baseado em dados de ensaios clínicos e estudos longitudinais; limitações específicas não foram reportadas no resumo.",
+      "2241": "REJEITAR (43.8)\nRejeitado: específico demais e sem implicações interessantes.\nRejeitado: opinião, comentário ou editorial apresentado como descoberta.\nIA: Trata-se de uma revisão teórica voltada para a geração de hipóteses, sem a demonstração de uma descoberta empírica ou mecanismo comprovado. Como os próprios autores destacam que não há evidência adequada do efeito anticancerígeno da planta, a pesquisa não atinge o nível de maturidade nem de apelo editorial exigido pela UFABC Science.\nTriagem: curiosidade 65 (Explora conexões hipotéticas entre fitoquímicos de uma planta, microbiota intestinal e hormônios sexuais no câncer.).\nPotencial de curiosidade: 45 — A proposta de ligar extratos de uma planta à microbiota intestinal e aos hormônios sexuais tem certo interesse teórico, mas a falta de resultados empíricos limita a curiosidade do leitor.\nRelevância científica: 50 — Embora revisado por pares, o artigo apenas sistematiza a literatura existente e levanta uma hipótese sem gerar novos dados de bancada ou ensaios clínicos.\nGrau de novidade: 40 — A publicação formula uma conjectura de pesquisa, sem introduzir descobertas empíricas inéditas ou novas metodologias experimentais.\nPotencial de impacto: 35 — O impacto prático é muito incerto e distante, dependendo inteiramente de futuras pesquisas que confirmem a composição e a atividade farmacológica da planta.\nQualidade das evidências: 45 — É uma revisão narrativa que reconhece abertamente a ausência de evidências diretas sobre a planta e a escassez de ensaios clínicos de fase III na área.",
+      "2650": "REJEITAR (53.2)\nRejeitado: específico demais e sem implicações interessantes.\nIA: A pesquisa avalia arranjos institucionais e parcerias de trabalho na Armênia após o conflito de 2020. Embora o estudo seja metodologicamente correto e revisado por pares, trata-se de um estudo de caso focado em políticas públicas regionais. Falta ao artigo o potencial de gerar fascínio ou curiosidade abrangente no leitor da UFABC Science, justificando sua rejeição.\nTriagem: curiosidade 52 (Estudo sociológico sobre programas de reintegração social e laboral de veteranos e deslocados pós-guerra na Armênia.).\nPotencial de curiosidade: 40 — Trata de políticas públicas institucionais e trabalhistas em um contexto geográfico específico, despertando pouco apelo para o público geral.\nRelevância científica: 65 — Estudo qualitativo bem fundamentado em teorias de governança colaborativa e análise documental.\nGrau de novidade: 50 — Aplica conceitos conhecidos de parceria social e requalificação a um novo estudo de caso regional.\nPotencial de impacto: 50 — Oferece visões úteis para a gestão de políticas públicas em contextos pós-conflito, mas possui impacto global limitado.\nQualidade das evidências: 75 — Trabalho qualitativo revisado por pares baseado em dados de políticas públicas e perspectivas de partes interessadas.",
+      "3024": "REJEITAR (40.5)\nRejeitado: não apresenta novidade relevante.\nRejeitado: resultado trivial ou esperado.\nIA: O estudo realiza uma comparação qualitativa entre Austrália e Malásia sobre o impacto da IA no trabalho, chegando a conclusões genéricas já amplamente consolidadas, como a necessidade de requalificação profissional. A ausência de dados empíricos inéditos ou de descobertas surpreendentes resulta em pontuações baixas nos critérios de curiosidade e novidade. Por esses motivos, a pesquisa não preenche os requisitos para publicação na UFABC Science.\nTriagem: curiosidade 72 (Investiga o impacto do avanço da inteligência artificial na substituição e criação de empregos no mercado de trabalho.).\nPotencial de curiosidade: 35 — O estudo aborda diretrizes gerais de mercado de trabalho e IA sem apresentar achados surpreendentes ou contra-intuitivos para o público geral.\nRelevância científica: 50 — Trata-se de um estudo qualitativo síntese baseado em revisão temática de literatura e documentos governamentais de dois países.\nGrau de novidade: 30 — A conclusão de que requalificação e governança ética são cruciais para mitigar a automação é um consenso amplo na literatura econômica recente.\nPotencial de impacto: 40 — Oferece um panorama útil para gestores de políticas na Austrália e Malásia, mas possui baixo potencial de transformação direta da área.\nQualidade das evidências: 55 — Trabalho revisado por pares, porém limitado a uma abordagem descritiva e qualitativa baseada na literatura existente, sem novos dados empíricos.",
+      "3094": "REJEITAR (58.5)\nRejeitado: não apresenta novidade relevante.\nIA: A pesquisa não deve ser convertida em matéria porque é uma revisão narrativa da literatura, sem a apresentação de descobertas empíricas inéditas ou dados primários originais. Embora o tema aborde mecanismos biológicos importantes da privação de sono, a própria publicação destaca que as relações causais diretas ainda não foram comprovadas. De acordo com os critérios editoriais da UFABC Science, priorizam-se avanços científicos originais e transformadores em vez de compilações burocráticas ou teóricas de estudos anteriores.\nTriagem: curiosidade 78 (Explora como a privação de sono afeta as mitocôndrias cerebrais e a função cognitiva, tema de grande apelo geral.).\nPotencial de curiosidade: 60 — A relação entre privação de sono e estresse celular desperta algum interesse geral, mas o formato de revisão narrativa reduz o apelo de uma descoberta surpreendente ou inédita.\nRelevância científica: 65 — O estudo sintetiza achados de diversas pesquisas sobre controle de qualidade mitocondrial e disfunção cognitiva, embora a própria fonte aponte que relações causais diretas ainda não estão estabelecidas.\nGrau de novidade: 45 — Por ser uma revisão narrativa da literatura existente, o trabalho não apresenta novos experimentos, dados primários ou metodologias inéditas.\nPotencial de impacto: 55 — Mapeia potenciais alvos terapêuticos futuros para intervenções metabólicas e neuroimunes, mas não propõe ou valida uma nova tecnologia ou tratamento.\nQualidade das evidências: 70 — Artigo de revisão publicado em periódico com revisão por pares verificada, contudo limitado por compilar estudos prévios sem meta-análise quantitativa.",
+      "3286": "REJEITAR (59.9)\nRejeitado: específico demais e sem implicações interessantes.\nIA: Apesar de ser uma pesquisa tecnicamente sólida e revisada por pares, o trabalho lida com otimização e engenharia térmica muito específica do telescópio solar AIMS. Por ser um tema estritamente técnico e focado no projeto de instrumentação astronômica, não possui o apelo nem o caráter surpreendente necessários para uma matéria de divulgação científica voltada ao público geral.\nTriagem: curiosidade 62 (Estudo de engenharia astronômica que analisa como a variação de calor afeta a nitidez de imagens em um telescópio solar.).\nPotencial de curiosidade: 42 — O estudo lida com detalhes altamente técnicos de engenharia óptico-térmica de um telescópio específico, apresentando pouco apelo de curiosidade para o público geral.\nRelevância científica: 72 — Traz diretrizes quantitativas úteis para o projeto de telescópios solares de próxima geração, respaldadas por modelagem fluida e computacional rigorosa.\nGrau de novidade: 65 — Aplica um arcabouço unificado de diferença de caminho óptico por simulação CFD ao telescópio AIMS e identifica um efeito de aquecimento contraintuitivo no inverno.\nPotencial de impacto: 55 — O impacto é limitado ao nicho de engenharia de telescópios solares e instrumentação astronômica.\nQualidade das evidências: 80 — Estudo publicado em periódico revisado por pares com metodologia detalhada de simulação computacional baseada em dados reais de um observatório."
+    },
+    "ai_provider": "openai_compatible",
+    "articles_selected": 8,
+    "contents_generated": 0,
+    "verification_passed": 0,
+    "verification_warning": 0,
+    "verification_failed": 0,
+    "generation_skipped": {
+      "aguardando_curadoria": 2969,
+      "informacao_insuficiente": 81,
+      "ja_aprovado": 27,
+      "rejeitado_pela_curadoria": 214,
+      "sem_alteracoes": 29,
+      "bloqueado_por_verificacao": 11,
+      "abaixo_do_corte_editorial": 1
+    },
+    "markdown_files": []
+  },
+  "errors": [
+    "triagem do lote 1: Provedor indisponível: HTTP 503",
+    "triagem do lote 2: Provedor indisponível: HTTP 503",
+    "artigo 1757: Provedor indisponível: HTTP 503",
+    "artigo 930: Provedor indisponível: HTTP 429",
+    "artigo 1651: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2306: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3071: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2657: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3101: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3112: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3076: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3111: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3075: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3113: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 3115: Provedor indisponível: cota de requisições esgotada (HTTP 429)",
+    "artigo 2667: Provedor indisponível: cota de requisições esgotada (HTTP 429)"
+  ],
+  "messages": []
+}
